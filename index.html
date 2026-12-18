@@ -1,0 +1,2424 @@
+<!doctype html>
+<html lang="si">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#0a5c50" />
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d1514" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="Daily Notes" />
+<meta name="description" content="දිනපතා පාඩම් note photo එකෙන් Sinhala + English summary එකයි ප්‍රශ්නයි හදන්න." />
+<link rel="manifest" href="data:application/octet-stream;base64,eyJiYWNrZ3JvdW5kX2NvbG9yIjoiI2VlZjJmMCIsImRlc2NyaXB0aW9uIjoiTm90ZSBwaG90byDgtpHgtprgt5ngtrHgt4ogc3VtbWFyeSDgtpHgtprgtrrgt5Ig4La04LeK4oCN4La74LeB4LeK4Lax4La64LeSIOC3hOC2r+C2sSBzdHVkeSBhcHAg4LaR4LaaLiBUdXJuIGRhaWx5IGxlc3NvbiBub3RlIHBob3RvcyBpbnRvIGEgYmlsaW5ndWFsIHN1bW1hcnkgYW5kIHF1aXouIiwiZGlzcGxheSI6InN0YW5kYWxvbmUiLCJpY29ucyI6W3sicHVycG9zZSI6ImFueSIsInNpemVzIjoiMTkyeDE5MiIsInNyYyI6Imljb24tMTkyLnBuZyIsInR5cGUiOiJpbWFnZS9wbmcifSx7InB1cnBvc2UiOiJhbnkiLCJzaXplcyI6IjUxMng1MTIiLCJzcmMiOiJpY29uLTUxMi5wbmciLCJ0eXBlIjoiaW1hZ2UvcG5nIn0seyJwdXJwb3NlIjoibWFza2FibGUiLCJzaXplcyI6IjUxMng1MTIiLCJzcmMiOiJpY29uLW1hc2thYmxlLTUxMi5wbmciLCJ0eXBlIjoiaW1hZ2UvcG5nIn1dLCJsYW5nIjoic2kiLCJuYW1lIjoi4Lav4LeS4Lax4La04Lat4LePIOC2tOC3j+C2qeC2uOC3iiDigJMgRGFpbHkgTm90ZXMiLCJvcmllbnRhdGlvbiI6InBvcnRyYWl0Iiwic2NvcGUiOiIuLi8iLCJzaG9ydF9uYW1lIjoiRGFpbHkgTm90ZXMiLCJzdGFydF91cmwiOiIuLi8iLCJ0aGVtZV9jb2xvciI6IiMwYTVjNTAifQ==" />
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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" />
+<link rel="apple-touch-icon" href="data:image/png;base64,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" />
+<title>දිනපතා පාඩම් – Daily Notes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#eef2f0; --surface:#ffffff; --surface2:#f4f7f5; --ink:#14201d; --muted:#5b6d68;
+  --line:#d8e2dd; --primary:#0a5c50; --primary-ink:#ffffff; --primary-soft:#e2f0ec;
+  --accent:#e86a2c; --accent-soft:#fdeee4; --blue:#2563b8; --blue-soft:#e6eefb;
+  --good:#177245; --good-soft:#e2f3e8; --bad:#b3261e; --bad-soft:#fbe9e7;
+  --warn-soft:#fdf3e0; --warn-ink:#7a5410; --shadow:0 10px 28px rgba(16,42,36,.10);
+  --radius:18px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0d1514; --surface:#16211f; --surface2:#1b2926; --ink:#e9f1ee; --muted:#9db3ac;
+    --line:#2a3b37; --primary:#2fbf9f; --primary-ink:#06231c; --primary-soft:#173a33;
+    --accent:#ff8a4c; --accent-soft:#3a2718; --blue:#7aa8e8; --blue-soft:#1c2c47;
+    --good:#5fd598; --good-soft:#173527; --bad:#ff9d94; --bad-soft:#3d1d1a;
+    --warn-soft:#38300f; --warn-ink:#f2cf7e; --shadow:0 10px 28px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Noto Sans Sinhala",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:16px; line-height:1.65;
+  padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+img{max-width:100%}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
+
+/* ---------- header ---------- */
+header.top{
+  position:sticky;top:0;z-index:30;background:var(--primary);color:#fff;
+  padding:calc(10px + env(safe-area-inset-top,0px)) 16px 12px;
+}
+@media (prefers-color-scheme: dark){header.top{background:#0e2a25;color:var(--ink)}}
+.top-row{max-width:880px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.top-row img{width:42px;height:42px;border-radius:11px;flex:none}
+.brand{flex:1;min-width:0}
+.brand b{display:block;font-size:1.12rem;line-height:1.3;font-weight:800}
+.brand span{display:block;font-size:.8rem;opacity:.85;line-height:1.35}
+.lang-seg{display:flex;background:rgba(255,255,255,.16);border-radius:999px;padding:3px;flex:none}
+.lang-seg button{
+  border:0;background:transparent;color:inherit;min-height:38px;min-width:44px;
+  padding:4px 10px;border-radius:999px;font-weight:700;font-size:.88rem;
+}
+.lang-seg button[aria-pressed="true"]{background:#fff;color:#0a5c50}
+@media (prefers-color-scheme: dark){.lang-seg button[aria-pressed="true"]{background:var(--primary);color:var(--primary-ink)}}
+
+main{max-width:880px;margin:0 auto;padding:18px 16px 8px}
+.view{display:none}
+.view.active{display:block}
+h1{font-size:1.45rem;line-height:1.4;margin:2px 0 4px;font-weight:800}
+h2{font-size:1.14rem;line-height:1.45;margin:0 0 8px;font-weight:800}
+h3{font-size:1rem;margin:0 0 6px;font-weight:700}
+p{margin:0 0 10px}
+.lead{color:var(--muted);margin-bottom:16px}
+.en-sub{display:block;color:var(--muted);font-size:.86em;font-weight:500}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px;margin:0 0 16px;box-shadow:var(--shadow);
+}
+.card.flat{box-shadow:none}
+.setup-card{border:2px solid var(--accent);background:var(--accent-soft)}
+.warn-card{background:var(--warn-soft);color:var(--warn-ink);border-color:transparent;box-shadow:none}
+.warn-card .en-sub{color:inherit;opacity:.85}
+ol.steps{margin:6px 0 12px;padding-left:1.35em}
+ol.steps li{margin:0 0 6px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:48px;padding:10px 18px;border-radius:14px;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink);font-weight:700;text-decoration:none;text-align:center;
+}
+.btn.primary{background:var(--primary);border-color:var(--primary);color:var(--primary-ink)}
+.btn.accent{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.ghost{background:transparent}
+.btn.danger{background:var(--bad-soft);border-color:transparent;color:var(--bad)}
+.btn.big{width:100%;font-size:1.06rem;min-height:56px;border-radius:16px}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap}
+.btn-row .btn{flex:1}
+label.field{display:block;font-weight:700;margin:0 0 6px}
+label.field .en-sub{display:inline;font-weight:500;margin-left:8px}
+.btn .en-sub{display:inline;color:inherit;opacity:.85;margin-left:8px;font-size:.92em}
+input[type="text"],input[type="password"],input[type="date"],input[type="search"],input[type="number"],input[type="month"],select,textarea{
+  width:100%;min-height:50px;padding:10px 14px;border:1px solid var(--line);
+  border-radius:14px;background:var(--surface2);color:var(--ink);margin:0 0 14px;
+}
+input::placeholder{color:var(--muted)}
+.hint{color:var(--muted);font-size:.9rem;margin:-6px 0 14px}
+.status-line{display:flex;align-items:center;gap:8px;font-weight:700;margin:0 0 12px}
+.dot{width:11px;height:11px;border-radius:50%;background:var(--bad);flex:none}
+.dot.ok{background:var(--good)}
+
+/* photo picker */
+.photo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 14px}
+.photo-grid:empty{display:none}
+.thumb{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:3/4;background:var(--surface2)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb button{
+  position:absolute;top:5px;right:5px;width:36px;height:36px;border-radius:50%;
+  border:0;background:rgba(10,20,18,.72);color:#fff;font-size:1rem;line-height:1;
+}
+.thumb .n{
+  position:absolute;left:6px;bottom:6px;background:rgba(10,20,18,.72);color:#fff;
+  border-radius:999px;padding:1px 9px;font-size:.78rem;font-weight:700;
+}
+.spinner{
+  width:20px;height:20px;border-radius:50%;flex:none;
+  border:3px solid rgba(255,255,255,.35);border-top-color:#fff;animation:spin .8s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion: reduce){.spinner{animation-duration:2.4s}}
+.gen-status{margin:12px 0 0;text-align:center;color:var(--muted);font-weight:600;min-height:1.6em}
+.error-box{
+  display:none;background:var(--bad-soft);color:var(--bad);border-radius:14px;
+  padding:14px 16px;margin:14px 0 0;font-weight:600;
+}
+.error-box.show{display:block}
+.error-box .en-sub{color:inherit;opacity:.88}
+
+/* library */
+.lesson-card{
+  display:flex;gap:14px;align-items:stretch;width:100%;text-align:left;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px;margin:0 0 12px;box-shadow:var(--shadow);
+}
+.lesson-card img{width:72px;height:88px;object-fit:cover;border-radius:12px;flex:none;background:var(--surface2)}
+.lesson-card .meta{flex:1;min-width:0}
+.lesson-card .t{font-weight:800;line-height:1.45;display:block}
+.lesson-card .s{color:var(--muted);font-size:.9rem;display:block;line-height:1.5}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+.chip{background:var(--primary-soft);color:var(--primary);border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:700}
+@media (prefers-color-scheme: dark){.chip{color:var(--primary)}}
+.chip.score{background:var(--blue-soft);color:var(--blue)}
+.empty{text-align:center;color:var(--muted);padding:34px 18px}
+.empty .big-ico{font-size:2.4rem;display:block;margin-bottom:8px}
+
+/* lesson detail */
+.back-btn{margin:0 0 14px}
+.lesson-photos{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 16px}
+.lesson-photos img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;border:1px solid var(--line);cursor:zoom-in}
+ul.points{margin:0;padding:0;list-style:none}
+ul.points li{padding:9px 0 9px 30px;position:relative;border-bottom:1px dashed var(--line)}
+ul.points li:last-child{border-bottom:0}
+ul.points li::before{
+  content:"✓";position:absolute;left:2px;top:9px;width:20px;height:20px;border-radius:50%;
+  background:var(--primary-soft);color:var(--primary);font-size:.75rem;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
+}
+.vocab-row{padding:10px 0;border-bottom:1px dashed var(--line)}
+.vocab-row:last-child{border-bottom:0}
+.vocab-row .term{font-weight:800;color:var(--blue)}
+.formula-row{padding:10px 0;border-bottom:1px dashed var(--line)}
+.formula-row:last-child{border-bottom:0}
+.formula{
+  font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:600;font-size:1.02rem;
+  background:var(--surface2);border:1px solid var(--line);border-radius:12px;
+  padding:10px 14px;margin:0 0 6px;overflow-wrap:anywhere;
+}
+.sec-head{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.sec-head .ico{
+  width:38px;height:38px;border-radius:12px;flex:none;display:flex;align-items:center;justify-content:center;
+  background:var(--primary-soft);font-size:1.15rem;
+}
+.sec-head h2{margin:0}
+.sec-head .en-sub{font-size:.82rem}
+
+/* quiz */
+.q-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin:0 0 14px}
+.q-num{color:var(--muted);font-weight:800;font-size:.85rem;letter-spacing:.02em}
+.q-text{font-weight:700;font-size:1.04rem;line-height:1.6;margin:2px 0 12px}
+.opt{
+  display:flex;gap:11px;align-items:flex-start;width:100%;text-align:left;
+  border:1.5px solid var(--line);background:var(--surface2);border-radius:14px;
+  padding:12px 14px;margin:0 0 9px;min-height:52px;line-height:1.55;
+}
+.opt .letter{
+  flex:none;width:28px;height:28px;border-radius:50%;background:var(--surface);
+  border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:.85rem;margin-top:1px;
+}
+.opt.selected{border-color:var(--blue);background:var(--blue-soft)}
+.opt.selected .letter{background:var(--blue);border-color:var(--blue);color:#fff}
+.opt.correct{border-color:var(--good);background:var(--good-soft)}
+.opt.correct .letter{background:var(--good);border-color:var(--good);color:#fff}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt.wrong .letter{background:var(--bad);border-color:var(--bad);color:#fff}
+.opt .en-sub{font-size:.88em}
+.explain{display:none;border-radius:12px;padding:12px 14px;margin-top:4px;background:var(--surface2);line-height:1.6}
+.explain.show{display:block}
+.explain b.verdict-good{color:var(--good)}
+.explain b.verdict-bad{color:var(--bad)}
+.score-banner{
+  display:none;text-align:center;border-radius:var(--radius);padding:20px 16px;margin:0 0 16px;
+  background:var(--primary);color:#fff;
+}
+@media (prefers-color-scheme: dark){.score-banner{background:#0e2a25;color:var(--ink);border:1px solid var(--line)}}
+.score-banner.show{display:block}
+.score-banner .score{font-size:2.1rem;font-weight:800;line-height:1.25}
+.score-banner .en-sub{color:inherit;opacity:.85}
+
+/* bottom nav */
+nav.tabs{
+  position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--surface);
+  border-top:1px solid var(--line);
+  padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+}
+nav.tabs .inner{max-width:880px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr)}
+nav.tabs button{
+  border:0;background:transparent;padding:9px 4px 7px;min-height:62px;
+  display:flex;flex-direction:column;align-items:center;gap:1px;
+  color:var(--muted);font-weight:700;font-size:.72rem;line-height:1.3;
+}
+nav.tabs button .ico{font-size:1.3rem;line-height:1.2}
+nav.tabs button[aria-current="page"]{color:var(--primary)}
+
+/* modal + toast + lightbox */
+.modal-back{
+  display:none;position:fixed;inset:0;z-index:50;background:rgba(8,18,16,.55);
+  align-items:flex-end;justify-content:center;padding:16px;
+}
+.modal-back.show{display:flex}
+.modal{
+  background:var(--surface);border-radius:20px;padding:22px;width:100%;max-width:460px;
+  box-shadow:var(--shadow);margin-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+}
+#toast{
+  position:fixed;left:50%;transform:translateX(-50%) translateY(20px);z-index:60;
+  bottom:calc(96px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  background:var(--ink);color:var(--bg);border-radius:999px;padding:11px 20px;
+  font-weight:700;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  max-width:calc(100vw - 32px);text-align:center;line-height:1.45;
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#lightbox{
+  display:none;position:fixed;inset:0;z-index:55;background:rgba(5,10,9,.94);
+  align-items:center;justify-content:center;padding:16px;
+}
+#lightbox.show{display:flex}
+#lightbox img{max-width:100%;max-height:100%;border-radius:12px}
+#lightbox button{
+  position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:14px;
+  width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.16);
+  color:#fff;font-size:1.2rem;
+}
+
+/* expenses */
+.month-row{display:flex;gap:8px;align-items:stretch;margin:0 0 6px}
+.month-row input[type="month"]{flex:1;margin:0;text-align:center;font-weight:700}
+.month-row .btn{min-width:52px;padding:10px 12px;font-size:1.15rem}
+.exp-total{text-align:center;padding:8px 0 4px}
+.exp-total .lbl{color:var(--muted);font-weight:700;font-size:.92rem}
+.exp-total .amt{font-size:2.15rem;font-weight:800;line-height:1.3;color:var(--primary)}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 4px}
+.stat{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.stat .lbl{color:var(--muted);font-size:.86rem;font-weight:700;line-height:1.45}
+.stat .val{font-size:1.22rem;font-weight:800;line-height:1.4}
+.stat .sub{color:var(--muted);font-size:.82rem;line-height:1.4}
+.break-row{padding:8px 0;border-bottom:1px dashed var(--line)}
+.break-row:last-child{border-bottom:0}
+.break-top{display:flex;justify-content:space-between;gap:12px;font-weight:700}
+.break-top .amt{white-space:nowrap}
+.break-bar{height:9px;border-radius:999px;background:var(--surface2);border:1px solid var(--line);margin-top:5px;overflow:hidden}
+.break-bar span{display:block;height:100%;background:var(--primary);border-radius:999px}
+.break-bar.extra span{background:var(--accent)}
+.meal-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.meal-grid label.field{font-size:.95rem}
+.day-total-line{font-weight:800;font-size:1.05rem;margin:2px 0 14px}
+.day-total-line .amt{color:var(--primary)}
+.exp-day{padding:14px 16px}
+.exp-day-head{display:flex;justify-content:space-between;gap:12px;align-items:baseline;border-bottom:1px dashed var(--line);padding-bottom:8px;margin-bottom:4px}
+.exp-day-head .d{font-weight:800}
+.exp-day-head .amt{font-weight:800;color:var(--primary);white-space:nowrap}
+.exp-row{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--line)}
+.exp-row:last-child{border-bottom:0}
+.exp-row .ico{width:38px;height:38px;border-radius:12px;flex:none;display:flex;align-items:center;justify-content:center;background:var(--primary-soft);font-size:1.1rem}
+.exp-row.extra .ico{background:var(--accent-soft)}
+.exp-row .meta{flex:1;min-width:0}
+.exp-row .t{font-weight:700;line-height:1.45;display:block;overflow-wrap:anywhere}
+.exp-row .s{color:var(--muted);font-size:.87rem;line-height:1.5;display:block;overflow-wrap:anywhere}
+.exp-row .amt{font-weight:800;white-space:nowrap}
+.icon-btn{flex:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--surface2);font-size:1rem}
+.icon-btn.danger{background:var(--bad-soft);border-color:transparent}
+
+/* goals */
+.goal-overall{text-align:center;padding:6px 0 2px}
+.goal-overall .amt{font-size:2.15rem;font-weight:800;line-height:1.3;color:var(--primary)}
+.goal-overall .lbl{color:var(--muted);font-weight:700;font-size:.92rem}
+.progress-track{height:12px;border-radius:999px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;margin:10px 0 4px}
+.progress-track span{display:block;height:100%;background:var(--primary);border-radius:999px;transition:width .3s}
+.progress-track.done span{background:var(--good)}
+textarea{min-height:96px;resize:vertical;line-height:1.6}
+input[type="range"]{width:100%;min-height:44px;accent-color:var(--primary);margin:0 0 6px}
+.goal-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+@media (max-width:480px){.goal-form-grid{grid-template-columns:1fr}}
+.goal-list{position:relative;margin:6px 0 0 10px;padding-left:24px;border-left:3px solid var(--line)}
+.goal-card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin:0 0 14px;box-shadow:var(--shadow)}
+.goal-card::before{content:"";position:absolute;left:-33px;top:22px;width:15px;height:15px;border-radius:50%;background:var(--surface);border:4px solid var(--primary)}
+.goal-card.is-done::before{border-color:var(--good);background:var(--good)}
+.goal-card.is-progress::before{border-color:var(--accent)}
+.goal-head{display:flex;gap:10px;align-items:flex-start}
+.goal-head .meta{flex:1;min-width:0}
+.goal-title{font-weight:800;font-size:1.08rem;line-height:1.5;overflow-wrap:anywhere}
+.goal-card.is-done .goal-title{text-decoration:line-through;text-decoration-thickness:2px}
+.goal-target{color:var(--muted);font-weight:700;font-size:.9rem}
+.goal-year{flex:none;background:var(--primary);color:var(--primary-ink);border-radius:12px;padding:6px 10px;font-weight:800;line-height:1.3;text-align:center}
+.status-chip{display:inline-block;border-radius:999px;padding:2px 11px;font-size:.8rem;font-weight:800;margin-top:6px;background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
+.status-chip.progress{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+.status-chip.done{background:var(--good-soft);color:var(--good);border-color:transparent}
+.goal-note{color:var(--muted);margin:8px 0 0;overflow-wrap:anywhere;white-space:pre-wrap}
+.goal-progress-line{display:flex;justify-content:space-between;font-weight:800;margin-top:10px}
+.goal-progress-line .pct{color:var(--primary)}
+ul.goal-steps{list-style:none;margin:10px 0 0;padding:0}
+ul.goal-steps li{border-top:1px dashed var(--line)}
+ul.goal-steps label{display:flex;gap:11px;align-items:flex-start;padding:11px 2px;cursor:pointer;line-height:1.55;overflow-wrap:anywhere}
+ul.goal-steps input[type="checkbox"]{width:24px;height:24px;flex:none;margin:2px 0 0;accent-color:var(--primary)}
+ul.goal-steps li.done span{text-decoration:line-through;color:var(--muted)}
+.goal-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.goal-actions .btn{flex:1;min-height:44px;padding:8px 10px}
+.goal-actions .icon-btn{width:44px;height:44px}
+
+.hidden{display:none !important}
+.small{font-size:.9rem;color:var(--muted)}
+@media (min-width:700px){
+  .photo-grid,.lesson-photos{grid-template-columns:repeat(4,1fr)}
+  h1{font-size:1.7rem}
+}
+@media (max-width:380px){
+  .photo-grid,.lesson-photos{grid-template-columns:repeat(2,1fr)}
+  .brand span{display:none}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-row">
+    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAYQUlEQVR4nO2deZQd1X3nv797b1W9pd/rvQXa0IKE2MQiMAFsx2BjJzHYASe2sTEe744Tx0nOyUl8Zo5nPCHOOJPgxNiJ7ThxgnFOnDNjsCcTiIkxOMYIzCAhNiGQBGjt5amXt9Wruvf+5o/XkkDqbiTVe92vmvs5fXR01E/1avnUvb/7u79bRbmbfhUOx6kiFnoHHOnGCeRIhBPIkQgnkCMRTiBHIpxAjkQ4gRyJcAI5EuEEciTCCeRIhBPIkQgnkCMRTiBHIpxAjkQ4gRyJcAI5EuEEciTCCeRIhBPIkQgnkCMRTiBHIpxAjkQ4gRyJcAI5EuEEciTCCeRIhBPIkQjV1q3T9A/TnB8zEIy5P+I4cfhlf7addglEgATHoDoLvJocCqEH4xxqDUQEQZCHu5f2mtQWgSQQgaosi6Q3qdoG2ciAZzwOBnkwP7Ib93G/D+0cSgYDwnBN84TmCYMaQRK8w79qC60XSILLLAeF/nhQut6bWiviDNnZvLCgLBo3x++dsOcXULMuJksOs0VsuBLaPVXzdIMPEhRBAbYd39ZigSRQZnmVqn45d/AsEVVY1EE1VrP5b0E5mAZHzDWLuhOoFRBAiooFeUFenl2zz0/qhzRPCWTa4VArBWq2Pe/wyv+Q3w/GMCsJFsAc7acFFJhAgDj842gBDM2IAdElz8nQ8pK+N7QvCmRb7lDLLpgAaiwvVuE3c/s1owbypu1xLAjNexKW65Jyg951WbHaImz5LdqyzTXbkv+RGc4SNyBkq7brSIpgaAIGvLdnxDJGo7UOtWZbEqixuMarXKnqkyzVfCUhHCcGMSxB9qm3COQA08JNt1LG6/1yM23Ywm06WgQxIo/6i2qTRdTa0KUFaKCbzIWyETIlz+QIQVJQCzb0muHEzpiwaOTl2R71MuJXze6e6Fcn3wQBMWiAzABpjUTXXRAJokpdHypHYdSWvMWipHnGGrGVYu7zbyRyObGeoVv11S0bxifvt6SgamS04cvO6n3bpqGNq7r7Cz67DvEEeGm0/siO8bt/Prxjf6U75wkiO3Pmnxg2I1dOmf/Xqq9u72TqiSMFTdX0mqVdn7txw9UXDhJJwM7bjGDaWb+8+JaLTvut69bccd+eW+98Xhv2lZjJIWIYRT2S8oZrBJn8DHeEQFLQZFm/9Zzer316U18xaEQxW0PUqm568cNsmJHzxaeuXXfx2p6PfXlLNTSeopmaISuQUVQwXAFakGxZeIGEQL1u1i3Lf/MzFxTzXj2MlaRWHNprCQIAa1Grh79w9uBXf2PjB299bJYiGiYIgt+q1r0jcsXG8B/ffE6xK6g3jJKu2TlFiOApUauHb9x42oeuOWOiGs9+MlsWGyywQEJQuW7ecF7/m87ti6PI2ZMcKcka/aFrVg52B5Fu+0h2gQUiwBh+x2WneTRLxZDjJBFEsTErhvK/sKG3Fhop2ntPLrBAzPAUnTGU0wC5mLlFWAZAF63tNrbtN2VHxEDavErRtOOkIADg03oy85DO7wiB3KxFOzDzEhN0hECOdjA/d6UTyJEIJ5AjEU4gRyKcQI5EOIEciXACORLhBHIkwgnkSIQTyJEIJ5AjESkWiAF+DZSAMHf0YS58SeupwQwpSHrSzkPJwoIiiIgo1q1cTtpCUikQM5SkWkM/+tTo8ESdiBbr+o3mkZ61rOfslb22I++UVAokBIWRufOhF4bHa54SnXheW0RzRn3XwfJENXr9uadHse60FbvpE8gyB5589LmR4YlaV9a3vMgXsBJISbF119hZy3v6i4HWrVg93jrSJxABYB6ZDJUky50cX7YGBhNRpO2hqXCwOwvojlovlz6BGABRb5evDTLebGt4FxEEAFJQd95n5o6yB2kUiIiMsRtX9W/fOzlVjfzXQAxUj+KL1g4s6cvFsXExUFKaK4EKOf/6y1dt3j48Ohku3lEYASyILlk/uOnMQWNsp9mDNAoEgAha276u4NrXnRFGHZogaQnNdJfvSx3PT438SZNKgdB0yDAML/rFrMyIoo4bvR8hrQLh8GKgzrwvW0vH2oNUz4U5OgEnkCMRTiBHIpxAjkQ4gRyJcAI5EuEEciTCCeRIhBPIkQgnkCMRKRaow5crzA0vllK4tArUrDb3vbTO5fmeUnLGJ8mnjFRegKY9U7X4kR0jIxP1Dp5qnBlmDPVkX7d+qJjztOmsGueTJZUCSUG1hr7zod2lcsNXInX3MREOTtT3laq//vo1WV+luio3fQJZZs+T254tlcphVyatqzJ85ZXK4bbdpSvOPV1H+lVe89XBpE+g5qqMsXIj1asyLFhJGis3wOl+Rnb6BGquyhgoBDv2ccYjm85qaEGkDQ8UAhB13EqLkyF9Agkio+3G1f3P7ptMbwwU6bi/kNm4ut9om97+C2kUCICxnAvU9ZevTvsoLBcoNwpbAJoV9cWc99aLV3TsYyvmxlPSWpt2e5BSgXB0VUbnLleYmyjWnV0sf6KkVSBMr8pI6xVYDO4ASO9UhqNDcAI5EuEEciTCCeRIhBPIkQgnkCMRTiBHIpxAjkQ4gRyJcAI5EpHiqQwAlplSO5sxI82H+qbokNIqEAOCKPAkUl1RfBwkyGhrbGpm6VMpEANSUBTbn+8YOTBeS9UdOxfMPNSdvWhtf9ZX2qaj1DWVAglCrO33N7+wZ6ziyUUVxu06MLV7uHzDFasznkxF25o+gSxz4KktO4f3lCqFRfeujKyvhsdrW3eOXXleOlZrpE+g5qqMg+N1L82rMmbDkvU9eXCizjYd44P0tf/NVRnFnGcsOv8GPUGISBAxI9ZcC3Ux65EgTsOCkzS2QNPvynhmz0StES+Od2UYbS1zNlBDXZlCzr9o7YA1NhUtUAoFIhjDPV3Br16+6mdPD5fKYdpHYcw8OJA9c2lxWX++kPWVIqONMZpw5BUgBKLOrN9Nn0AAiBBru6Qnd/0Vq6qhXujdaQG5QAlJVmtjdSNWQmTgiaPCWAYb2BhsAAJ1UOCRSoFw2CEQsn5aD+FlWK01cyBUHgzRGOfqS6iPcqMEkgBRfhmCXsougZcFA7oONiDRCW1Sis9+s+NKRbJkVpiZLXk5UoIqe+3++3n/j3liO4ejMCFMY1oRlYOXp/xyGrhELL+Ghl4Hrws6hNUgubBHkGKBUg8bCI9Ujg89ZZ/9lt37Q9QOggRkAKEgAsjs0U/GVT70BI8+and8i3rPFWfeKFa/C34BUWVhmyIn0ALBBl4Xokmz9U/sjm8jLsPLI+gFAFgwAwx+2aJbklA5qDzAPP6U2fz7dsft8oI/oJVvQ1wHMxZoJNFB4dhrCDbwu/jQNn3vu+yTt4EIQS9IgQ3YzPIGKwZbsAFbqBwy/Tz5nL7/g+bRz4MIQmKBMvJOoHmnac+++/UPb+DxZ5Admv7HE04bWmut0VBZ+N32ib/UD3wUbCC9BXHICTS/HLHngY/AanhdsPFJbcAyugJkPBhjwQa5Jbz3Hv2Tj8HGEHL+37/nBJpH2MDL89hW/cBHAAMZvCLKOQGMRT6D+7bb50a40AVtABsjM8h77jEPfgYymP9g2gk0bzCEQmPCPPS7MA2IU7EnG2DXKL/vb/U7/kr/x7NcLDRTjDGyg/aFu+yTX4WXO9nNJsQJNF+whcqYbX/OpW3wu072MjNDSYQxPvz3uhKhVOHrbou/9G+mKwslYbRG0GOe+HMeewIq2wyG5qcxcgLNC2yhsjy2zT5/B4I+2JOefrGMbAaf/Z55cBcXMvAkPIXf/9/mI3+v6zEKGVgo6Lp54s+OTHRoOx+1Lk6g+YEhpN3+N9C1U8gda4NCAd+4337tJ2awC9rAMggYLOD2h+2bvxRv2cNZT1tV5H338fDD5OfA+vxVxe68Mra9EqVbIGa2nfEz183ODJnhqRfsvh9BFU4h9CnksHmH/exdujsLc3iozoA2GMhjxzC/5Uvx1j02E5DVDbvrn4UQUWTOXdV98Znd1dAI0cbeLN2ZaL9zZlKZYz1bGsZCKt737whHEfSdlECWEXgYK+Ojt5vIIOfDHvcl2uLNG8SZS0QUW/Jy9sADsjZiVQ9Av3jewH2PjwmgfQmijrkAJwkRAfzk7tL+Q81VGQs7pUorB/PrlnbP3F8QwVq7/z6QmmM/LeOYlqL5/Ggp8Bvf0c+Ncl8exzxQVApUIqwbor/5gMp7CGMWMkB1nx15hM64FlzftK4n50vTznOTVoGY+V8f3fPc/glJ1AnT8Y/vHrtwzcDVFywz5pi7nUE+6mM8uQMqmC3RZxlZD2H8ihktY1As4gs/MHdutUPFY+0hgrHwBL72fjVYQLmO6fUpbLj0mFh1LRt7xlCur+hPVmMl2nWW0ieQZQ589fjOsR37JgpZr3OqOR7fVVq9pLD29GIUm6NFksxQHtcPICzN2AI19z8f4Ml9fNYSis20Q9qgmMc9W+0X7jH9XTDH9XuCUKri6++XV6ynqTLUkdCcJE/tJIa26M17/V3e2FTkSdGmIVn6gujmqoyXxiqeIstY8PC5+QNAEPaMVnB8i0hAfRQmOv5sWwYR8nl84W5zxRfjf3va5nPTg6xcgF2j/InvaCVwfA/tSZQq+PgbxIffIMuVl9kDBkmEJZiGZVJKLOnLmHY+jTp9AjVXZeR8ZTtpVQYRWUYu8I77DQPg+ghsdEzFhbEIFJTEJ/9B//f/azyFD9+uH9nFxTyYERl87HYzWkbGwzGRlRSYqOHyNfQ/f13VG8dETgwhEZagawwhBHXnvbbW3KVPIAJZy+ed0ecpEcadUhBda8SFnLdhRY8xdoYif5LHZIa1QSGL8Tp+7ev6mw/a3hx8hYbGzX+ntx/gQi999nv6/h22J4djYipBaGgMFvDNm5UvoM1MhUAvKzEzbQ2hUykQQWs71JN9+6Ur+wuZhd6daZb25a699IxC1jNmxjXtr7iKllEs4OkDfO1X4ruftEMFGAtjkfexc5Q/8139lXvMN35qBwqIZxryhzG+/B61/nSqNTDLwu6juyDbmQRCGoNoHK6oX3NacXl/12QtWsg9OTzY7unypRCxtse1BwQGda2AnB6CMcOTuHub/fQ/6v2TGHyZJdqiL49HdvODO3UhmCHl40mMlPH56+Q7N4lXBM5HEbAauSXwisLUjcHB8VC28+WsqRQIzTcmxYaIBorBQu8LwNCWZ7Kn+VuLoA8q01yUw4Dv4ftbeOcwlg+gHr+ib7MMT8HHsXEPACUxVsG154s//GVZrULONiPCFpkBCCEsGrEpTUVtbYTSKhAOv24i1h0xjieapSiZCCam/HJkT0PlRYiAwGGEW98th6fsvz7FfTkck8HmmZY0C0K1gXVD9NX3KWPAcwQfbKjnHCZ4EvsPRWNTkSepfdOq6YuBjqF55Rb8Z44dBMfwC6L/QugGSBxJAP7df/LOX0rlEOrVLgJhevb06++Xy3rRiI/NWR+FLWRGDF7KhiHkjn2ViUrsiTau/k69QOmAIJZdc0Q0QQhjFDL450+ogQLV4tli4Wma4/Y/vUG+foOYqs7+YRIwIXWvo/4LWIeAfPjZ8cjM0rG2CCdQ+yEJ3aDT30jF1TBhs15HCtQbWDNA3/mw8gQiPWujoiTGqvjQFfITbzomZ3g8ArouVvwK/LwiE8X6/ifGMr5sa6m9E2hesBEyPbT616CrR865FJiq4cqz6Lb3qsiAeYYaQikwWcNlq+jWd8vjcobHQLARskO0+l1Wx8r3fvb0oe17Kzlf2HaWBHWEQJ0zn9UuSMJEct0H0HUGTHikL1MSk2XceKW45Z2yVDu2dRGESKMvj2/cpDLeLDnDo59WiKfEmTdS92qO64AYnggjze1+dElHCKRkR8yotxOCiZAbkuf/HuIKcNQUT6I8hd+5Rv7em+WBcSgJKSBoOrIuh7jtveqcFVQL54yTSEBXqXimPOdT0A0mCVBpKp6HW3OBBSJCrPnFkZoCUvFArlOHJKKqWPc+sfY9CEchjs6aCUKtjj96p/yda8ShKsZrqEY4VMNEDV+8QV5/sXi10IfADGvkZX+KTD9sLAQB/NjOiXanobHgeSAGpKQfPHzwt9+wUIu75xOCieSlt/DUTi5tQdDXXFVIBGYw40vvUVdvsP/0c7v3EK8aoJsuE9ecIyr1ucdoBCI0DslLbqGlb0RUsZCeEntGqpu3j+cyst010QsskLVcyMr/eLK08alDbz2vqx5qJRevR0SwGl5BXv1tc99NPLal2WBM/4ZRqeG6C8R1G0UUw/cBRqUOMXfPxYzGuLz4v4lzP4moApJG28D3v3XvS6OTjf6ir9s+mTov2bS5kZL+8+1PT1Ua2UC2+4AXmGaqJuhTV91BSy5HfRQkmus0CBAC5RrKdcR2+i+z20MQCqYBXZWXfF6c/1uIqgwRa5vLZn6y7eC37n2xJ+/NejKpZdddcdhIfloYxEKj61T+r7XI+vK5fdWP/uVjX/v0pr5i0IhitqAOfShgciTiugh61Fu+a7b8sd3+twDB6wIAtvJw0nj2bCGBJGyMcJwKa+RlX6RlV3GjYpg8JXK+t/mZ0d/8621ENEMdGgAQw9hGhU0EcPJacsWVWsJNAGAmVgZ9p3jJjeXuvHromfHrb9n8uRs3XH3hIJEE7EKXyrcPGUeRhZCX/pFY+mbzxK088ggAqDxEM6jgVwwqpm8mAixMCF1D0C/O/qQ87zPIDZqwnAl8kJyqNe6454Vb73zeWvhKzFJHJqytx+WDbEJQ3AKBWhS7JurC0HQop14cqX/w1scuO6v3bZuGNq7q7i/4i2xo1jxHzFi7NO9JqtfLaumb1GlX2r0/tLv+F49sRlgCAKFACkJOa8Qa1oA1hE+F1bTil8Tad1PPehtHHJYzmezuA+U7frzn3i0jz+6rdOc8pWgWeywJT0eHDFdJeIdLURLRsiA6uYbGcsaT8PDws+M/faqU8WXgdUSaqrUQIYrtG88buOXmc1YM5U1cjQzkyrerlW/nqV08/DMe28KV3QgPcTTRrC2k7BJk+qnnbDF0GQ1egqDbamPDcibjw8vc9bO9n7tj+/5DYSGr+rp8a3mOGlaCqjd2stUk/JY08C0QiAGPeMyKMSNWe1onqOBuHnlXVhGw+F5j0MQyfE/8+9aRLTsnPnXtmvddtbyYC2BqjdhybqVYv0asvwnWIK5C16Y7L78bImABtrBxKBvlIPChMk/snvyL7z9/96PDWV8OdfvG8qsN2qUxlWr9aSKvVeFBa1ogBZQNbWmos31dT7xjbZ27WXAIYEYx51Ub5r/e8cx37t/zgatW/PKlp60YzAEWXDOGjSUmn71mwS6TNcJWfQlIiUBqjYeeGf+nB/b+yyMH65HpznmW+QRGr0aKronyg3E8KkSuVatVW5kH+l4lc2Mh5BZ0rIsfY1lJ6iv4e0fr/+Xbz3zlX3ZfvqH3F88fuGht97K+TCEnSYjDFbMCQBzbg5Pxc/snH352/Mfbxp58YSqKbSGnunPeiaUKLVEQxaOT5QdFizqvJq0RyAAZwT+qBz8NvSsy8aSlFFc6zhfMMMy+J7K+rIX6Bw8fvGvzgWLOG+oOBov+0v5MIaesZSLaVwpLU9HwRFiaihqx9T2RC2QukCfQZzWxRIrZjI1/39iKoEwLF8u37EILIGT8wWjhh8vGA0LEWOAnYKcEZmhmKakn7wEwlveX6i+N1B7ewc03wjJYCSEFeYpygcpnwAzLbE4sQmRYQT6zGSl9N2y8KES2tY9aaJlAFsgSb214Hxnpvn3JhCJULEla6NnalNBsjZp/9z0ReK+owmA0h/NsZ6yXnnWTTBBS5LUeHxu/qx7ubGHoc4RWdjUGyAv+P5Xgett72+DUWb6uWAqZ5jhqC+jpXIflNj6EJE1Mn65EUYogUoI85qhS3TI+dZ/Wk+2wBy2fTG06dH/Nv2pv38e7azd0NdZ6OiNAs5wPC5GFDWxAyEuQdQ1WC2BrY60n6o1dlerjjWgvkSdEK+Oel0OZX7mq5RuVQATEVhSkPd+Pz/Z1ZhaDGFAw99kL9nGfDz1TVafjpCBjq7EuaX3ImCqRJApaMuc16/e1QyA0n4xEiBkNS4f/YUYYIIHQg3H2tIjm+zMVINuqTpN2DbcZ0AwB5ASLl716b8bPGg4YJBbv3Om80/RmPmLK9uZrpo/j1b3g10Jl/aLEBa2ORDiBHIlwAjkS4QRyJMIJ5EiEE8iRCCeQIxFOIEcinECORDiBHIlwAjkS4QRyJMIJ5EiEE8iRCCeQIxFOIEcinECORDiBHIlwAjkS4QRyJMIJ5EiEE8iRCCeQIxFOIEcinECORDiBHIlwAjkS8f8BUGPSTdW+DrsAAAAASUVORK5CYII=" alt="" />
+    <div class="brand">
+      <b>දිනපතා පාඩම්</b>
+      <span>Daily Notes · Mechatronics NVQ 5</span>
+    </div>
+    <div class="lang-seg" role="group" aria-label="භාෂාව / Language">
+      <button type="button" data-lang="si" aria-pressed="true">සිං</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="both" aria-pressed="false">දෙකම</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ============ HOME / NEW LESSON ============ -->
+  <section class="view" id="view-home">
+    <h1 data-ui="homeTitle"></h1>
+    <p class="lead" data-ui="homeLead"></p>
+
+    <div class="card setup-card hidden" id="setupCard">
+      <h2 data-ui="setupTitle"></h2>
+      <p data-ui="setupBody"></p>
+      <div class="btn-row">
+        <button type="button" class="btn accent" id="setupGoBtn" data-ui="setupBtn"></button>
+      </div>
+    </div>
+
+    <div class="card">
+      <label class="field" for="lessonDate" data-ui="dateLabel"></label>
+      <input type="date" id="lessonDate" />
+      <label class="field" for="lessonSubject" data-ui="subjectLabel"></label>
+      <input type="text" id="lessonSubject" autocomplete="off" />
+      <p class="hint" data-ui="subjectHint"></p>
+
+      <label class="field" data-ui="photoLabel"></label>
+      <div class="photo-grid" id="photoGrid"></div>
+      <div class="btn-row">
+        <button type="button" class="btn" id="cameraBtn"></button>
+        <button type="button" class="btn" id="galleryBtn"></button>
+      </div>
+      <input type="file" id="cameraInput" accept="image/*" capture="environment" class="hidden" />
+      <input type="file" id="galleryInput" accept="image/*" multiple class="hidden" />
+      <p class="hint" id="photoHint" style="margin-top:10px"></p>
+
+      <button type="button" class="btn primary big" id="generateBtn"></button>
+      <p class="gen-status" id="genStatus" aria-live="polite"></p>
+      <div class="error-box" id="genError" role="alert"></div>
+    </div>
+
+    <div class="card flat" id="installCard">
+      <div class="sec-head">
+        <span class="ico" aria-hidden="true">📱</span>
+        <div>
+          <h2 data-ui="installTitle"></h2>
+        </div>
+      </div>
+      <div id="installBody"></div>
+    </div>
+  </section>
+
+  <!-- ============ LIBRARY ============ -->
+  <section class="view" id="view-library">
+    <h1 data-ui="libraryTitle"></h1>
+    <p class="lead" data-ui="libraryLead"></p>
+    <input type="search" id="searchInput" autocomplete="off" />
+    <div id="lessonList"></div>
+    <div class="card warn-card flat">
+      <p style="margin:0" data-ui="storageWarn"></p>
+    </div>
+  </section>
+
+  <!-- ============ LESSON DETAIL ============ -->
+  <section class="view" id="view-lesson">
+    <button type="button" class="btn ghost back-btn" id="backBtn"></button>
+    <div id="lessonDetail"></div>
+  </section>
+
+
+  <!-- ============ EXPENSES ============ -->
+  <section class="view" id="view-expenses">
+    <h1 data-ui="expensesTitle"></h1>
+    <p class="lead" data-ui="expensesLead"></p>
+
+    <div class="card">
+      <label class="field" for="expenseMonth" data-ui="monthLabel"></label>
+      <div class="month-row">
+        <button type="button" class="btn" id="prevMonthBtn" aria-label="කලින් මාසය / Previous month">‹</button>
+        <input type="month" id="expenseMonth" aria-label="මාසය / Month" />
+        <button type="button" class="btn" id="nextMonthBtn" aria-label="ඊළඟ මාසය / Next month">›</button>
+      </div>
+      <div id="expenseSummary"></div>
+      <div id="expenseBreakdown"></div>
+    </div>
+
+    <div class="card" id="foodFormCard">
+      <div class="sec-head">
+        <span class="ico" aria-hidden="true">🍚</span>
+        <div><h2 data-ui="foodTitle"></h2></div>
+      </div>
+      <label class="field" for="expFoodDate" data-ui="foodDate"></label>
+      <input type="date" id="expFoodDate" aria-label="කෑම වියදම් දිනය / Food expense date" />
+      <p class="hint hidden" id="foodExistsHint" data-ui="foodExistsHint"></p>
+      <div class="meal-grid">
+        <div>
+          <label class="field" for="expBreakfast" data-ui="breakfast"></label>
+          <input type="number" id="expBreakfast" aria-label="උදේ කෑම Rs. / Breakfast Rs." min="0" step="any" inputmode="decimal" placeholder="0" />
+        </div>
+        <div>
+          <label class="field" for="expLunch" data-ui="lunch"></label>
+          <input type="number" id="expLunch" aria-label="දවල් කෑම Rs. / Lunch Rs." min="0" step="any" inputmode="decimal" placeholder="0" />
+        </div>
+        <div>
+          <label class="field" for="expDinner" data-ui="dinner"></label>
+          <input type="number" id="expDinner" aria-label="රෑ කෑම Rs. / Dinner Rs." min="0" step="any" inputmode="decimal" placeholder="0" />
+        </div>
+        <div>
+          <label class="field" for="expSnacks" data-ui="snacks"></label>
+          <input type="number" id="expSnacks" aria-label="තේ කෙටි කෑම Rs. / Snacks tea Rs." min="0" step="any" inputmode="decimal" placeholder="0" />
+        </div>
+      </div>
+      <p class="day-total-line" id="foodDayTotal"></p>
+      <button type="button" class="btn primary big" id="saveFoodBtn"></button>
+      <div class="btn-row hidden" id="deleteFoodRow" style="margin-top:12px">
+        <button type="button" class="btn danger" id="deleteFoodBtn"></button>
+      </div>
+    </div>
+
+    <div class="card" id="extraFormCard">
+      <div class="sec-head">
+        <span class="ico" aria-hidden="true">🧾</span>
+        <div><h2 data-ui="extraTitle"></h2></div>
+      </div>
+      <label class="field" for="expExtraDate" data-ui="extraDate"></label>
+      <input type="date" id="expExtraDate" aria-label="අමතර වියදම් දිනය / Extra expense date" />
+      <label class="field" for="expAmount" data-ui="amountLabel"></label>
+      <input type="number" id="expAmount" aria-label="අමතර වියදමේ ගාණ Rs. / Extra expense amount Rs." min="0" step="any" inputmode="decimal" placeholder="0" />
+      <label class="field" for="expCategory" data-ui="categoryLabel"></label>
+      <select id="expCategory" aria-label="අමතර වියදම් වර්ගය / Extra expense category"></select>
+      <label class="field" for="expNote" data-ui="noteLabel"></label>
+      <input type="text" id="expNote" aria-label="අමතර වියදම් සටහන / Extra expense note" autocomplete="off" maxlength="120" />
+      <button type="button" class="btn accent big" id="saveExtraBtn"></button>
+      <div class="btn-row hidden" id="cancelExtraRow" style="margin-top:12px">
+        <button type="button" class="btn" id="cancelExtraBtn"></button>
+      </div>
+    </div>
+
+    <h2 data-ui="dailyList"></h2>
+    <p class="lead" data-ui="dailyListLead"></p>
+    <div id="expenseList"></div>
+
+    <div class="card warn-card flat">
+      <p style="margin:0" data-ui="storageWarn"></p>
+    </div>
+  </section>
+
+
+  <!-- ============ GOALS ============ -->
+  <section class="view" id="view-goals">
+    <h1 data-ui="goalsTitle"></h1>
+    <p class="lead" data-ui="goalsLead"></p>
+
+    <div class="card" id="goalOverallCard"></div>
+
+    <div class="card" id="goalFormCard">
+      <div class="sec-head">
+        <span class="ico" aria-hidden="true">🎯</span>
+        <div><h2 data-ui="goalFormTitle"></h2></div>
+      </div>
+      <label class="field" for="goalTitle" data-ui="goalTitleLabel"></label>
+      <input type="text" id="goalTitle" aria-label="ඉලක්කයේ නම / Goal title" autocomplete="off" maxlength="160" />
+      <div class="goal-form-grid">
+        <div>
+          <label class="field" for="goalYear" data-ui="goalYearLabel"></label>
+          <input type="number" id="goalYear" aria-label="ඉලක්ක අවුරුද්ද / Target year" min="2020" max="2100" step="1" inputmode="numeric" placeholder="2030" />
+        </div>
+        <div>
+          <label class="field" for="goalDate" data-ui="goalDateLabel"></label>
+          <input type="date" id="goalDate" aria-label="ඉලක්ක දිනය / Target date" />
+        </div>
+      </div>
+      <div class="goal-form-grid">
+        <div>
+          <label class="field" for="goalStatus" data-ui="goalStatusLabel"></label>
+          <select id="goalStatus" aria-label="තත්ත්වය / Status"></select>
+        </div>
+        <div>
+          <label class="field" for="goalProgressNum" data-ui="goalProgressLabel"></label>
+          <input type="number" id="goalProgressNum" aria-label="ප්‍රගතිය ප්‍රතිශතය / Progress percent" min="0" max="100" step="1" inputmode="numeric" placeholder="0" />
+        </div>
+      </div>
+      <input type="range" id="goalProgress" aria-label="ප්‍රගතිය / Progress" min="0" max="100" step="5" value="0" />
+      <label class="field" for="goalNote" data-ui="goalNoteLabel"></label>
+      <textarea id="goalNote" aria-label="ඉලක්කය ගැන සටහන / Goal note" maxlength="1000"></textarea>
+      <label class="field" for="goalSteps" data-ui="goalStepsLabel"></label>
+      <textarea id="goalSteps" aria-label="පොඩි පියවර / Sub-steps" maxlength="3000"></textarea>
+      <p class="hint" data-ui="goalStepsHint"></p>
+      <button type="button" class="btn primary big" id="saveGoalBtn"></button>
+      <div class="btn-row hidden" id="cancelGoalRow" style="margin-top:12px">
+        <button type="button" class="btn" id="cancelGoalBtn"></button>
+      </div>
+    </div>
+
+    <div class="card flat">
+      <div class="sec-head">
+        <span class="ico" aria-hidden="true">📋</span>
+        <div><h2 data-ui="goalImportTitle"></h2></div>
+      </div>
+      <p data-ui="goalImportBody"></p>
+      <label class="field" for="goalImportText" data-ui="goalImportLabel"></label>
+      <textarea id="goalImportText" aria-label="ඉලක්ක ලැයිස්තුව paste කරන්න / Paste goal list" maxlength="8000"></textarea>
+      <button type="button" class="btn accent big" id="importGoalsBtn"></button>
+    </div>
+
+    <h2 data-ui="goalListTitle"></h2>
+    <p class="lead" data-ui="goalListLead"></p>
+    <div id="goalList"></div>
+
+    <div class="card warn-card flat">
+      <p style="margin:0" data-ui="storageWarn"></p>
+    </div>
+  </section>
+
+  <!-- ============ SETTINGS ============ -->
+  <section class="view" id="view-settings">
+    <h1 data-ui="settingsTitle"></h1>
+    <p class="lead" data-ui="settingsLead"></p>
+
+    <div class="card">
+      <h2 data-ui="keyTitle"></h2>
+      <p class="status-line"><span class="dot" id="keyDot"></span><span id="keyStatus"></span></p>
+      <label class="field" for="apiKeyInput" data-ui="keyLabel"></label>
+      <input type="password" id="apiKeyInput" autocomplete="off" autocapitalize="off" spellcheck="false" />
+      <div class="btn-row">
+        <button type="button" class="btn" id="toggleKeyBtn"></button>
+        <button type="button" class="btn danger hidden" id="removeKeyBtn"></button>
+      </div>
+      <p class="hint" style="margin-top:12px" data-ui="keyHint"></p>
+
+      <label class="field" for="modelInput" data-ui="modelLabel"></label>
+      <input type="text" id="modelInput" autocomplete="off" autocapitalize="off" spellcheck="false" />
+      <p class="hint" data-ui="modelHint"></p>
+
+      <button type="button" class="btn primary big" id="saveSettingsBtn"></button>
+      <div class="error-box" id="settingsError" role="alert"></div>
+    </div>
+
+    <div class="card flat">
+      <div class="sec-head">
+        <span class="ico" aria-hidden="true">🔑</span>
+        <div>
+          <h2 data-ui="getKeyTitle"></h2>
+        </div>
+      </div>
+      <ol class="steps" id="getKeySteps"></ol>
+      <a class="btn accent" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer" data-ui="getKeyBtn"></a>
+      <p class="small" style="margin-top:12px" data-ui="keyPrivacy"></p>
+    </div>
+
+    <div class="card warn-card flat">
+      <p style="margin:0" data-ui="storageWarn"></p>
+    </div>
+  </section>
+</main>
+
+<nav class="tabs" aria-label="ප්‍රධාන මෙනුව / Main menu">
+  <div class="inner">
+    <button type="button" data-tab="home" aria-current="page"><span class="ico" aria-hidden="true">📷</span><span data-ui="tabHome"></span></button>
+    <button type="button" data-tab="library"><span class="ico" aria-hidden="true">📚</span><span data-ui="tabLibrary"></span></button>
+    <button type="button" data-tab="expenses"><span class="ico" aria-hidden="true">💰</span><span data-ui="tabExpenses"></span></button>
+    <button type="button" data-tab="goals"><span class="ico" aria-hidden="true">🎯</span><span data-ui="tabGoals"></span></button>
+    <button type="button" data-tab="settings"><span class="ico" aria-hidden="true">⚙️</span><span data-ui="tabSettings"></span></button>
+  </div>
+</nav>
+
+<div class="modal-back" id="confirmBack" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+  <div class="modal">
+    <h2 id="confirmTitle"></h2>
+    <p id="confirmBody"></p>
+    <div class="btn-row">
+      <button type="button" class="btn" id="confirmCancel"></button>
+      <button type="button" class="btn danger" id="confirmOk"></button>
+    </div>
+  </div>
+</div>
+
+<div id="lightbox" role="dialog" aria-label="Photo">
+  <button type="button" id="lightboxClose" aria-label="වහන්න / Close">✕</button>
+  <img id="lightboxImg" alt="පාඩමේ note photo එක / Lesson note photo" />
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+/* ================= UI strings (Sinhala first) ================= */
+var UI = {
+  homeTitle:{si:"අද පාඩම දාමු 📖",en:"Add today's lesson 📖"},
+  homeLead:{si:"Note එකේ photo එකක් දැම්මම summary එකයි, වැදගත් කරුණුයි, ප්‍රශ්න ටිකයි හදලා දෙනවා.",en:"Add a photo of your notes and get a summary, key points and quiz questions."},
+  setupTitle:{si:"මුලින්ම පොඩි setup එකක් ඕනේ 🔑",en:"One small setup first 🔑"},
+  setupBody:{si:"මේ app එක phone එකේම වැඩ කරන නිසා, summary හදන්න ඔයාගේම free Gemini API key එක ඕනේ. විනාඩි 2කින් හදාගන්න පුළුවන්, සල්ලි යන්නේ නෑ.",en:"This app runs on your phone, so it needs your own free Gemini API key to make summaries. It takes about 2 minutes and costs nothing."},
+  setupBtn:{si:"Key එක දාන්න යන්න",en:"Add my key"},
+  dateLabel:{si:"පාඩමේ දිනය",en:"Lesson date"},
+  subjectLabel:{si:"විෂය / පාඩමේ නම (අවශ්‍ය නම් විතරක්)",en:"Subject / topic (optional)"},
+  subjectHint:{si:"උදා: Electrical Technology, DC Generator වගේ. හිස්ව තිබ්බත් කමක් නෑ.",en:"E.g. Electrical Technology, DC Generator. You can leave it empty."},
+  subjectPh:{si:"විෂය ලියන්න…",en:"Type the subject…"},
+  photoLabel:{si:"Note photos (උපරිම 4ක්)",en:"Note photos (up to 4)"},
+  cameraBtn:{si:"📷 Camera එකෙන් ගන්න",en:"📷 Take photo"},
+  galleryBtn:{si:"🖼️ Gallery එකෙන් ගන්න",en:"🖼️ From gallery"},
+  photoHint:{si:"එක දවසේ පාඩමේ පිටු 4ක් වෙනකල් දාන්න පුළුවන්. අකුරු පැහැදිලිව පේන photo එකක් ගන්න.",en:"Add up to 4 pages of one day's lesson. Use a clear photo where the writing is readable."},
+  generateBtn:{si:"✨ Summary එකයි ප්‍රශ්නයි හදන්න",en:"✨ Make summary + questions"},
+  generating:{si:"පාඩම කියවනවා… ටිකක් ඉන්න ⏳",en:"Reading your lesson… please wait ⏳"},
+  installTitle:{si:"Phone එකේ Home screen එකට දාගන්න",en:"Add to your phone's Home screen"},
+  libraryTitle:{si:"මගේ පාඩම් 📚",en:"My lessons 📚"},
+  libraryLead:{si:"කලින් හදපු පාඩම් මෙතනින් ආයෙ බලන්න, ප්‍රශ්න වලට උත්තර දෙන්න පුළුවන්.",en:"Review past lessons and answer their questions again."},
+  searchPh:{si:"පාඩමක් හොයන්න… (නම, විෂය, දිනය)",en:"Search lessons… (name, subject, date)"},
+  settingsTitle:{si:"Settings ⚙️",en:"Settings ⚙️"},
+  settingsLead:{si:"Gemini API key එකයි model එකයි මෙතනින් දාන්න, වෙනස් කරන්න පුළුවන්.",en:"Add or change your Gemini API key and model here."},
+  keyTitle:{si:"Gemini API key එක",en:"Gemini API key"},
+  keySaved:{si:"Key එක save වෙලා තියෙනවා ✓",en:"Key is saved ✓"},
+  keyMissing:{si:"තවම key එකක් දාලා නෑ",en:"No key added yet"},
+  keyLabel:{si:"අලුත් key එක paste කරන්න",en:"Paste a new key"},
+  keyPh:{si:"Key එක මෙතන paste කරන්න…",en:"Paste your key here…"},
+  showKey:{si:"👁️ පෙන්වන්න",en:"👁️ Show"},
+  hideKey:{si:"🙈 හංගන්න",en:"🙈 Hide"},
+  removeKey:{si:"🗑️ Key එක අයින් කරන්න",en:"🗑️ Remove key"},
+  keyHint:{si:"Key එක save වෙන්නේ ඔයාගේ phone එකේ browser එකේ විතරයි. කාටවත් එවන්න එපා, password එකක් වගේ තියාගන්න.",en:"The key is stored only in your phone's browser. Never send it to anyone — treat it like a password."},
+  modelLabel:{si:"Gemini model එක",en:"Gemini model"},
+  modelHint:{si:"Default එක free tier එකේ වැඩ කරන Flash model එකක්. Quota ඉවර වුණොත් gemini-3.5-flash-lite කියලා දාලා බලන්න.",en:"The default is a free-tier Flash model. If quota runs out, try gemini-3.5-flash-lite."},
+  saveSettings:{si:"💾 Save කරන්න",en:"💾 Save"},
+  settingsSaved:{si:"Save වුණා ✓",en:"Saved ✓"},
+  getKeyTitle:{si:"Free key එක ගන්නේ කොහොමද?",en:"How to get a free key"},
+  getKeyBtn:{si:"Google AI Studio එකට යන්න ↗",en:"Open Google AI Studio ↗"},
+  keyPrivacy:{si:"Photo එක summary එක හදන වෙලාවට විතරක් Google Gemini එකට යනවා. Free tier එකේදී Google එක ඒ data එයාලගේ products හොඳ කරන්න පාවිච්චි කරන්න පුළුවන්, ඒ නිසා රහස් දේවල් තියෙන photo දාන්න එපා.",en:"Photos are sent to Google Gemini only when generating. On the free tier Google may use that data to improve its products, so don't upload anything private."},
+  storageWarn:{si:"⚠️ පාඩම්, වියදම්, ඉලක්ක සහ key එක තියෙන්නේ මේ phone එකේ browser එකේ විතරයි. Browser data clear කළොත් ඒවා මැකෙන්න පුළුවන්.",en:"⚠️ Lessons, expenses, goals and your key live only in this phone's browser. Clearing browser data can delete them."},
+  tabHome:{si:"අලුත් පාඩම",en:"New lesson"},
+  tabLibrary:{si:"පාඩම්",en:"Lessons"},
+  tabSettings:{si:"Settings",en:"Settings"},
+  back:{si:"← පාඩම් ලැයිස්තුවට",en:"← Back to lessons"},
+  summary:{si:"පාඩමේ සාරාංශය",en:"Summary"},
+  keyPoints:{si:"වැදගත් කරුණු",en:"Key points"},
+  vocabulary:{si:"වචන ටික",en:"Vocabulary"},
+  formulas:{si:"සූත්‍ර",en:"Formulas"},
+  noFormulas:{si:"මේ පාඩමේ සූත්‍ර මුකුත් නෑ.",en:"No formulas in this lesson."},
+  quiz:{si:"ප්‍රශ්න ටික",en:"Quiz questions"},
+  question:{si:"ප්‍රශ්නය",en:"Question"},
+  checkAnswers:{si:"✅ උත්තර බලන්න",en:"✅ Check answers"},
+  retryQuiz:{si:"🔄 ආයෙ උත්තර දෙන්න",en:"🔄 Answer again"},
+  moreQuestions:{si:"➕ තව ප්‍රශ්න හදන්න",en:"➕ Make more questions"},
+  makingMore:{si:"අලුත් ප්‍රශ්න හදනවා… ⏳",en:"Making new questions… ⏳"},
+  correct:{si:"හරි! 🎉",en:"Correct! 🎉"},
+  wrong:{si:"වැරදියි",en:"Not quite"},
+  notAnswered:{si:"උත්තරයක් දීලා නෑ",en:"No answer given"},
+  correctAnswerIs:{si:"හරි උත්තරය",en:"Correct answer"},
+  yourScore:{si:"ඔයාගේ ලකුණු",en:"Your score"},
+  deleteLesson:{si:"🗑️ මේ පාඩම මකන්න",en:"🗑️ Delete this lesson"},
+  deleteTitle:{si:"පාඩම මකන්නද?",en:"Delete this lesson?"},
+  deleteBody:{si:"Photo ටිකයි summary එකයි ප්‍රශ්න ටිකයි ඔක්කොම මැකෙනවා. ආයෙ ගන්න බෑ.",en:"The photos, summary and questions will all be deleted. This can't be undone."},
+  cancel:{si:"එපා",en:"Cancel"},
+  confirmDelete:{si:"ඔව්, මකන්න",en:"Yes, delete"},
+  lessonDeleted:{si:"පාඩම මැකුවා",en:"Lesson deleted"},
+  lessonSaved:{si:"පාඩම save වුණා ✓",en:"Lesson saved ✓"},
+  emptyLibrary:{si:"තවම පාඩම් මුකුත් නෑ. අලුත් පාඩම tab එකෙන් note photo එකක් දාලා පටන් ගන්න 📷",en:"No lessons yet. Start by adding a note photo from the New lesson tab 📷"},
+  noResults:{si:"ඒ නමින් පාඩමක් හම්බවුණේ නෑ. වෙන වචනයක් ගහලා බලන්න.",en:"No lesson matched. Try a different word."},
+  questionsCount:{si:"ප්‍රශ්න",en:"questions"},
+  bestScore:{si:"හොඳම ලකුණු",en:"Best score"},
+  maxPhotos:{si:"උපරිම photo 4යි දාන්න පුළුවන්.",en:"You can add up to 4 photos."},
+  photoAdded:{si:"Photo එක දැම්මා ✓",en:"Photo added ✓"},
+  needPhoto:{si:"මුලින්ම note photo එකක්වත් දාන්න 📷",en:"Add at least one note photo first 📷"},
+  needKey:{si:"මුලින්ම Gemini API key එක දාන්න 🔑",en:"Add your Gemini API key first 🔑"},
+  badImage:{si:"මේ photo එක කියවන්න බැරි වුණා. JPG/PNG photo එකක් දාලා බලන්න.",en:"Couldn't read that photo. Try a JPG/PNG photo."},
+  installDone:{si:"✓ මේක Home screen එකෙන් open වෙලා තියෙන්නේ. App එකක් වගේම පාවිච්චි කරන්න පුළුවන්.",en:"✓ You're using this from your Home screen, just like an app."},
+  installBtn:{si:"📱 Home screen එකට දාන්න",en:"📱 Add to Home screen"},
+  tabExpenses:{si:"වියදම්",en:"Expenses"},
+  expensesTitle:{si:"මගේ වියදම් 💰",en:"My expenses 💰"},
+  expensesLead:{si:"කෑම වියදම් සහ අමතර වියදම් දිනපතා දාලා, මාසෙට කොච්චර යනවද කියලා බලන්න.",en:"Add daily food and extra expenses, and see how much the month costs."},
+  monthLabel:{si:"මාසය තෝරන්න",en:"Choose a month"},
+  monthTotal:{si:"මාසයේ මුළු වියදම",en:"Total this month"},
+  foodTotal:{si:"🍚 කෑම වියදම්",en:"🍚 Food"},
+  extraTotal:{si:"🧾 අමතර වියදම්",en:"🧾 Extra expenses"},
+  avgPerDay:{si:"දවසකට සාමාන්‍යය",en:"Average per day"},
+  daysEntered:{si:"වියදම් දාපු දවස්",en:"days entered"},
+  highestDay:{si:"වැඩිම වියදම් දවස",en:"Highest day"},
+  breakdown:{si:"වියදම් බෙදෙන විදිහ",en:"Where the money went"},
+  foodTitle:{si:"දවසේ කෑම වියදම්",en:"Daily food expenses"},
+  foodDate:{si:"දිනය",en:"Date"},
+  foodExistsHint:{si:"මේ දිනයට කෑම වියදම් දාලා තියෙනවා. ගණන් වෙනස් කරලා ආයෙ Save කරන්න පුළුවන්.",en:"Food expenses are already added for this date. Change the amounts and save again."},
+  breakfast:{si:"🌅 උදේ කෑම (Rs.)",en:"🌅 Breakfast (Rs.)"},
+  lunch:{si:"☀️ දවල් කෑම (Rs.)",en:"☀️ Lunch (Rs.)"},
+  dinner:{si:"🌙 රෑ කෑම (Rs.)",en:"🌙 Dinner (Rs.)"},
+  snacks:{si:"🍵 තේ / කෙටි කෑම (Rs.)",en:"🍵 Snacks / tea (Rs.)"},
+  breakfastShort:{si:"උදේ",en:"Breakfast"},
+  lunchShort:{si:"දවල්",en:"Lunch"},
+  dinnerShort:{si:"රෑ",en:"Dinner"},
+  snacksShort:{si:"තේ/කෙටි",en:"Snacks/tea"},
+  dayFoodTotal:{si:"එදා කෑම එකතුව",en:"Food total for the day"},
+  saveFood:{si:"💾 කෑම වියදම් Save කරන්න",en:"💾 Save food expenses"},
+  updateFood:{si:"💾 කෑම වියදම් Update කරන්න",en:"💾 Update food expenses"},
+  deleteFood:{si:"🗑️ මේ දවසේ කෑම වියදම් මකන්න",en:"🗑️ Delete this day's food expenses"},
+  foodSaved:{si:"කෑම වියදම් save වුණා ✓",en:"Food expenses saved ✓"},
+  foodDeleted:{si:"කෑම වියදම් මැකුවා",en:"Food expenses deleted"},
+  needFoodAmount:{si:"අඩුම එක කෑම වේලකටවත් ගාණක් දාන්න 🍚",en:"Enter an amount for at least one meal 🍚"},
+  extraTitle:{si:"අමතර වියදමක් දාන්න",en:"Add an extra expense"},
+  extraDate:{si:"දිනය",en:"Date"},
+  amountLabel:{si:"ගාණ (Rs.)",en:"Amount (Rs.)"},
+  categoryLabel:{si:"වර්ගය",en:"Category"},
+  noteLabel:{si:"සටහන (අවශ්‍ය නම් විතරක්)",en:"Note (optional)"},
+  notePh:{si:"උදා: බස් ගාස්තුව, drawing sheet…",en:"E.g. bus fare, drawing sheet…"},
+  addExtra:{si:"➕ අමතර වියදම දාන්න",en:"➕ Add extra expense"},
+  updateExtra:{si:"💾 අමතර වියදම Update කරන්න",en:"💾 Update extra expense"},
+  cancelEdit:{si:"එපා, අලුතින් දාන්න",en:"Cancel editing"},
+  extraSaved:{si:"අමතර වියදම save වුණා ✓",en:"Extra expense saved ✓"},
+  extraDeleted:{si:"අමතර වියදම මැකුවා",en:"Extra expense deleted"},
+  needExtraAmount:{si:"වියදමේ ගාණ දාන්න 💰",en:"Enter the expense amount 💰"},
+  catTransport:{si:"🚌 ගමන් වියදම්",en:"🚌 Transport"},
+  catStationery:{si:"✏️ ලියන / අඳින බඩු",en:"✏️ Stationery / drawing items"},
+  catPhone:{si:"📱 Phone / Data",en:"📱 Phone / data"},
+  catHostel:{si:"🏠 Hostel",en:"🏠 Hostel"},
+  catOther:{si:"📦 වෙනත්",en:"📦 Other"},
+  dailyList:{si:"දවස් අනුව වියදම්",en:"Expenses by day"},
+  dailyListLead:{si:"✏️ එකෙන් වෙනස් කරන්න, 🗑️ එකෙන් මකන්න පුළුවන්.",en:"Tap ✏️ to edit, 🗑️ to delete."},
+  dayTotal:{si:"එදා එකතුව",en:"Day total"},
+  emptyExpenses:{si:"මේ මාසෙට තවම වියදම් මුකුත් දාලා නෑ. උඩින් අද කෑම වියදම් ටික දාලා පටන් ගන්න 🍚",en:"No expenses for this month yet. Start by adding today's food expenses above 🍚"},
+  deleteExpenseTitle:{si:"මේ වියදම මකන්නද?",en:"Delete this expense?"},
+  deleteExpenseBody:{si:"මැකුවට පස්සේ ආයෙ ගන්න බෑ.",en:"This can't be undone."},
+  editExpense:{si:"වියදම වෙනස් කරන්න",en:"Edit expense"},
+  deleteExpense:{si:"වියදම මකන්න",en:"Delete expense"},
+  tabGoals:{si:"ඉලක්ක",en:"Goals"},
+  goalsTitle:{si:"මගේ අවුරුදු 10 ඉලක්ක 🎯",en:"My 10-year goals 🎯"},
+  goalsLead:{si:"ඔයාගේ ඉලක්ක ටික මෙතන දාලා, අවුරුද්දෙන් අවුරුද්ද ප්‍රගතිය බලන්න. ඔක්කොම තියෙන්නේ මේ phone එකේ විතරයි.",en:"Add your goals here and track your progress year by year. Everything stays only on this phone."},
+  goalOverall:{si:"මුළු ප්‍රගතිය",en:"Overall progress"},
+  goalCounts:{si:"ඉලක්ක",en:"goals"},
+  goalFormTitle:{si:"ඉලක්කයක් දාන්න",en:"Add a goal"},
+  goalTitleLabel:{si:"ඉලක්කය",en:"Goal"},
+  goalTitlePh:{si:"ඉලක්කය ලියන්න…",en:"Write your goal…"},
+  goalYearLabel:{si:"ඉලක්ක අවුරුද්ද",en:"Target year"},
+  goalDateLabel:{si:"ඉලක්ක දිනය (අවශ්‍ය නම් විතරක්)",en:"Target date (optional)"},
+  goalStatusLabel:{si:"තත්ත්වය",en:"Status"},
+  goalProgressLabel:{si:"ප්‍රගතිය (%)",en:"Progress (%)"},
+  goalNoteLabel:{si:"සටහන (අවශ්‍ය නම් විතරක්)",en:"Note (optional)"},
+  goalNotePh:{si:"මේ ඉලක්කය ගැන මතක තියාගන්න ඕනේ දේවල්…",en:"Anything to remember about this goal…"},
+  goalStepsLabel:{si:"පොඩි පියවර (අවශ්‍ය නම් විතරක්)",en:"Sub-steps (optional)"},
+  goalStepsPh:{si:"එක පේළියට එක පියවරක් ලියන්න…",en:"One step per line…"},
+  goalStepsHint:{si:"එක පේළියට එක පියවරක්. පියවර tick කළාම ප්‍රගතිය ඒ අනුව හැදෙනවා. ඉවර පියවරකට මුලින් [x] දාන්නත් පුළුවන්.",en:"One step per line. Ticking steps updates the progress. You can start a finished step with [x]."},
+  addGoal:{si:"➕ ඉලක්කය දාන්න",en:"➕ Add goal"},
+  updateGoal:{si:"💾 ඉලක්කය Update කරන්න",en:"💾 Update goal"},
+  cancelGoalEdit:{si:"එපා, අලුතින් දාන්න",en:"Cancel editing"},
+  goalSaved:{si:"ඉලක්කය save වුණා ✓",en:"Goal saved ✓"},
+  goalDeleted:{si:"ඉලක්කය මැකුවා",en:"Goal deleted"},
+  needGoalTitle:{si:"මුලින්ම ඉලක්කය ලියන්න 🎯",en:"Write the goal first 🎯"},
+  statusNotStarted:{si:"⚪ පටන් අරන් නෑ",en:"⚪ Not started"},
+  statusInProgress:{si:"🟠 කරගෙන යනවා",en:"🟠 In progress"},
+  statusDone:{si:"🟢 ඉවරයි",en:"🟢 Done"},
+  goalImportTitle:{si:"ලැයිස්තුවක් එකපාර දාන්න",en:"Add a whole list at once"},
+  goalImportBody:{si:"ඔයාගේ plan එකේ ඉලක්ක ටික මෙතන paste කරන්න — එක පේළියට එක ඉලක්කයක්. පේළිය මුලින් අවුරුද්ද තිබ්බොත් (උදා: 2028 - …) ඒක ඉලක්ක අවුරුද්ද විදිහට ගන්නවා.",en:"Paste your plan here — one goal per line. If a line starts with a year (e.g. 2028 - …) it becomes the target year."},
+  goalImportLabel:{si:"ඉලක්ක ලැයිස්තුව",en:"Goal list"},
+  goalImportPh:{si:"2027 - පළවෙනි ඉලක්කය\n2028 - දෙවෙනි ඉලක්කය\n2030 - තුන්වෙනි ඉලක්කය",en:"2027 - First goal\n2028 - Second goal\n2030 - Third goal"},
+  importGoals:{si:"📋 ඔක්කොම ඉලක්ක දාන්න",en:"📋 Add all these goals"},
+  goalsImported:{si:"ඉලක්ක දාලා ඉවරයි ✓",en:"Goals added ✓"},
+  needImportText:{si:"මුලින්ම ඉලක්ක ලැයිස්තුව paste කරන්න 📋",en:"Paste your goal list first 📋"},
+  goalListTitle:{si:"අවුරුදු 10 ගමන",en:"The 10-year journey"},
+  goalListLead:{si:"↑ ↓ වලින් පිළිවෙළ මාරු කරන්න, ✏️ එකෙන් වෙනස් කරන්න, 🗑️ එකෙන් මකන්න පුළුවන්.",en:"Use ↑ ↓ to reorder, ✏️ to edit and 🗑️ to delete."},
+  emptyGoals:{si:"තවම ඉලක්ක මුකුත් නෑ. උඩින් එකක් දාන්න, නැත්නම් ඔයාගේ plan එක paste කරලා එකපාර ඔක්කොම දාන්න 🎯",en:"No goals yet. Add one above, or paste your plan to add them all at once 🎯"},
+  deleteGoalTitle:{si:"මේ ඉලක්කය මකන්නද?",en:"Delete this goal?"},
+  deleteGoalBody:{si:"ඉලක්කයයි පියවර ටිකයි මැකෙනවා. ආයෙ ගන්න බෑ.",en:"The goal and its steps will be deleted. This can't be undone."},
+  editGoal:{si:"ඉලක්කය වෙනස් කරන්න",en:"Edit goal"},
+  deleteGoal:{si:"ඉලක්කය මකන්න",en:"Delete goal"},
+  moveUp:{si:"උඩට ගන්න",en:"Move up"},
+  moveDown:{si:"යටට ගන්න",en:"Move down"},
+  targetBy:{si:"ඉලක්කය",en:"Target"},
+  stepsDone:{si:"පියවර ඉවරයි",en:"steps done"}
+};
+var GET_KEY_STEPS = [
+  {si:"යට button එකෙන් Google AI Studio එක open කරලා, ඔයාගේ Google account එකෙන් sign in වෙන්න.",en:"Open Google AI Studio with the button below and sign in with your Google account."},
+  {si:"“Create API key” කියන එක ඔබන්න. අලුත් කෙනෙක් නම් default project එකක් එක්ක key එකක් හැදෙයි.",en:"Tap “Create API key”. New users get a default project and key automatically."},
+  {si:"Key එක copy කරලා, මෙතන උඩ තියෙන box එකට paste කරලා Save කරන්න. Card එකක් ඕනේ නෑ.",en:"Copy the key, paste it in the box above and tap Save. No card needed."}
+];
+var INSTALL_STEPS = [
+  {si:"මේ page එක Chrome එකෙන් open කරන්න.",en:"Open this page in Chrome."},
+  {si:"උඩ දකුණු පැත්තේ ⋮ menu එක ඔබන්න.",en:"Tap the ⋮ menu at the top right."},
+  {si:"“Add to Home screen” (හෝ “Install app”) තෝරන්න.",en:"Choose “Add to Home screen” (or “Install app”)."},
+  {si:"එතකොට phone එකේ app icon එකක් වගේ එනවා. ඒක ඔබලා කෙලින්ම open කරන්න පුළුවන්.",en:"An app icon appears on your phone — tap it to open straight away."}
+];
+
+/* ================= state ================= */
+var LS_KEY = "dailyNotes.geminiKey";
+var LS_MODEL = "dailyNotes.model";
+var LS_LANG = "dailyNotes.lang";
+var DEFAULT_MODEL = "gemini-3.8-flash";
+var state = {
+  lang: localStorage.getItem(LS_LANG) || "both",
+  pendingPhotos: [],          // {dataUrl, mime}
+  lessons: [],
+  currentLessonId: null,
+  expenses: [],
+  goals: [],
+  editingGoalId: null,
+  editingExtraId: null,
+  answers: {},                // questionIndex -> optionIndex
+  checked: false,
+  generating: false,
+  deferredInstall: null,
+  confirmAction: null
+};
+function $(id){ return document.getElementById(id); }
+function esc(s){
+  return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+  });
+}
+function t(key){ var o = UI[key]; if(!o) return key; return state.lang === "en" ? o.en : o.si; }
+function tEn(key){ var o = UI[key]; return o ? o.en : ""; }
+/* bilingual block: Sinhala first, English under it in "both" mode */
+function bi(si, en, cls){
+  si = si || ""; en = en || "";
+  if(state.lang === "en") return '<span class="' + (cls||"") + '">' + esc(en || si) + "</span>";
+  if(state.lang === "si" || !en || en === si) return '<span class="' + (cls||"") + '">' + esc(si || en) + "</span>";
+  return '<span class="' + (cls||"") + '">' + esc(si) + '</span><span class="en-sub">' + esc(en) + "</span>";
+}
+var toastTimer = null;
+function toast(msg){
+  var el = $("toast"); el.textContent = msg; el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ el.classList.remove("show"); }, 3200);
+}
+
+/* ================= IndexedDB (lessons + photos) ================= */
+var dbPromise = null;
+function openDb(){
+  if(dbPromise) return dbPromise;
+  dbPromise = new Promise(function(resolve, reject){
+    var req = indexedDB.open("daily-notes-app", 3);
+    req.onupgradeneeded = function(){
+      var db = req.result;
+      if(!db.objectStoreNames.contains("lessons")) db.createObjectStore("lessons", {keyPath:"id"});
+      if(!db.objectStoreNames.contains("expenses")) db.createObjectStore("expenses", {keyPath:"id"});
+      if(!db.objectStoreNames.contains("goals")) db.createObjectStore("goals", {keyPath:"id"});
+    };
+    req.onsuccess = function(){ resolve(req.result); };
+    req.onerror = function(){ reject(req.error); };
+  });
+  return dbPromise;
+}
+function idbAll(){
+  return openDb().then(function(db){
+    return new Promise(function(resolve, reject){
+      var req = db.transaction("lessons","readonly").objectStore("lessons").getAll();
+      req.onsuccess = function(){ resolve(req.result || []); };
+      req.onerror = function(){ reject(req.error); };
+    });
+  });
+}
+function idbPut(lesson){
+  return openDb().then(function(db){
+    return new Promise(function(resolve, reject){
+      var tx = db.transaction("lessons","readwrite");
+      tx.objectStore("lessons").put(lesson);
+      tx.oncomplete = function(){ resolve(); };
+      tx.onerror = function(){ reject(tx.error); };
+    });
+  });
+}
+function idbDelete(id){
+  return openDb().then(function(db){
+    return new Promise(function(resolve, reject){
+      var tx = db.transaction("lessons","readwrite");
+      tx.objectStore("lessons").delete(id);
+      tx.oncomplete = function(){ resolve(); };
+      tx.onerror = function(){ reject(tx.error); };
+    });
+  });
+}
+function loadLessons(){
+  return idbAll().then(function(list){
+    list.sort(function(a,b){ return (b.createdAt||0) - (a.createdAt||0); });
+    state.lessons = list;
+    renderLibrary();
+  }).catch(function(){ state.lessons = []; renderLibrary(); });
+}
+
+/* ================= chrome / language ================= */
+function applyChrome(){
+  document.querySelectorAll("[data-ui]").forEach(function(el){
+    el.innerHTML = bi(UI[el.dataset.ui].si, UI[el.dataset.ui].en);
+  });
+  document.querySelectorAll("[data-ui-en]").forEach(function(el){
+    el.textContent = state.lang === "both" ? tEn(el.dataset.uiEn) : "";
+    el.style.display = state.lang === "both" ? "" : "none";
+  });
+  document.querySelectorAll(".lang-seg button").forEach(function(b){
+    b.setAttribute("aria-pressed", b.dataset.lang === state.lang ? "true" : "false");
+  });
+  $("lessonSubject").placeholder = t("subjectPh");
+  $("searchInput").placeholder = t("searchPh");
+  $("expNote").placeholder = t("notePh");
+  if($("goalTitle")){ $("goalTitle").placeholder = t("goalTitlePh"); $("goalNote").placeholder = t("goalNotePh"); $("goalSteps").placeholder = t("goalStepsPh"); $("goalImportText").placeholder = t("goalImportPh"); }
+  $("apiKeyInput").placeholder = t("keyPh");
+  $("cameraBtn").innerHTML = esc(t("cameraBtn"));
+  $("galleryBtn").innerHTML = esc(t("galleryBtn"));
+  $("photoHint").textContent = t("photoHint") + " (" + state.pendingPhotos.length + "/4)";
+  if(!state.generating) $("generateBtn").innerHTML = esc(t("generateBtn"));
+  $("backBtn").innerHTML = esc(t("back"));
+  $("toggleKeyBtn").innerHTML = esc($("apiKeyInput").type === "password" ? t("showKey") : t("hideKey"));
+  $("removeKeyBtn").innerHTML = esc(t("removeKey"));
+  $("saveSettingsBtn").innerHTML = esc(t("saveSettings"));
+  $("confirmCancel").innerHTML = esc(t("cancel"));
+  $("getKeySteps").innerHTML = GET_KEY_STEPS.map(function(s){
+    return "<li>" + bi(s.si, s.en) + "</li>";
+  }).join("");
+  renderInstall();
+  renderKeyStatus();
+  if(typeof renderExpenses === "function") renderExpenses();
+  if(typeof renderGoals === "function") renderGoals();
+  renderLibrary();
+  if(state.currentLessonId) renderLessonDetail();
+}
+function renderInstall(){
+  var standalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+  var body = $("installBody");
+  if(standalone){
+    body.innerHTML = "<p style='margin:0'>" + bi(UI.installDone.si, UI.installDone.en) + "</p>";
+    return;
+  }
+  var html = '<ol class="steps">' + INSTALL_STEPS.map(function(s){
+    return "<li>" + bi(s.si, s.en) + "</li>";
+  }).join("") + "</ol>";
+  if(state.deferredInstall){
+    html += '<button type="button" class="btn primary" id="installNowBtn">' + esc(t("installBtn")) + "</button>";
+  }
+  body.innerHTML = html;
+  var btn = $("installNowBtn");
+  if(btn) btn.addEventListener("click", function(){
+    if(!state.deferredInstall) return;
+    var showInstallPrompt = state.deferredInstall.prompt.bind(state.deferredInstall);
+    showInstallPrompt();
+    state.deferredInstall.userChoice.then(function(){ state.deferredInstall = null; renderInstall(); });
+  });
+}
+window.addEventListener("beforeinstallprompt", function(e){
+  e.preventDefault();
+  state.deferredInstall = e;
+  renderInstall();
+});
+function renderKeyStatus(){
+  var has = !!localStorage.getItem(LS_KEY);
+  $("keyDot").className = "dot" + (has ? " ok" : "");
+  $("keyStatus").innerHTML = bi(has ? UI.keySaved.si : UI.keyMissing.si, has ? UI.keySaved.en : UI.keyMissing.en);
+  $("removeKeyBtn").classList.toggle("hidden", !has);
+  $("setupCard").classList.toggle("hidden", has);
+}
+
+/* ================= navigation ================= */
+function showView(name){
+  ["home","library","lesson","expenses","goals","settings"].forEach(function(v){
+    $("view-" + v).classList.toggle("active", v === name);
+  });
+  document.querySelectorAll("nav.tabs button").forEach(function(b){
+    if(b.dataset.tab === name || (name === "lesson" && b.dataset.tab === "library")){
+      b.setAttribute("aria-current","page");
+    } else {
+      b.removeAttribute("aria-current");
+    }
+  });
+  window.scrollTo(0,0);
+}
+document.querySelectorAll("nav.tabs button").forEach(function(b){
+  b.addEventListener("click", function(){ showView(b.dataset.tab); });
+});
+document.querySelectorAll(".lang-seg button").forEach(function(b){
+  b.addEventListener("click", function(){
+    state.lang = b.dataset.lang;
+    localStorage.setItem(LS_LANG, state.lang);
+    applyChrome();
+  });
+});
+$("setupGoBtn").addEventListener("click", function(){ showView("settings"); });
+$("backBtn").addEventListener("click", function(){
+  state.currentLessonId = null;
+  showView("library");
+});
+
+/* ================= photo picking + compression ================= */
+function renderPendingPhotos(){
+  var grid = $("photoGrid");
+  grid.innerHTML = state.pendingPhotos.map(function(p, i){
+    return '<div class="thumb"><img src="' + p.dataUrl + '" alt="Note photo ' + (i+1) + '" />' +
+      '<span class="n">' + (i+1) + '</span>' +
+      '<button type="button" data-remove="' + i + '" aria-label="Photo එක අයින් කරන්න / Remove photo">✕</button></div>';
+  }).join("");
+  grid.querySelectorAll("[data-remove]").forEach(function(b){
+    b.addEventListener("click", function(){
+      state.pendingPhotos.splice(Number(b.dataset.remove), 1);
+      renderPendingPhotos();
+    });
+  });
+  $("photoHint").textContent = t("photoHint") + " (" + state.pendingPhotos.length + "/4)";
+}
+function fileToPhoto(file){
+  return new Promise(function(resolve, reject){
+    var url = URL.createObjectURL(file);
+    var img = new Image();
+    img.onload = function(){
+      try{
+        var max = 1600;
+        var scale = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight));
+        var w = Math.max(1, Math.round(img.naturalWidth * scale));
+        var h = Math.max(1, Math.round(img.naturalHeight * scale));
+        var canvas = document.createElement("canvas");
+        canvas.width = w; canvas.height = h;
+        var ctx = canvas.getContext("2d");
+        ctx.fillStyle = "#ffffff"; ctx.fillRect(0,0,w,h);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        resolve({dataUrl: canvas.toDataURL("image/jpeg", 0.82), mime: "image/jpeg"});
+      }catch(e){ URL.revokeObjectURL(url); reject(e); }
+    };
+    img.onerror = function(){ URL.revokeObjectURL(url); reject(new Error("bad image")); };
+    img.src = url;
+  });
+}
+function handleFiles(fileList){
+  var files = Array.prototype.slice.call(fileList || []).filter(function(f){
+    return !f.type || f.type.indexOf("image/") === 0;
+  });
+  if(!files.length) return;
+  var room = 4 - state.pendingPhotos.length;
+  if(room <= 0){ toast(t("maxPhotos")); return; }
+  if(files.length > room){ toast(t("maxPhotos")); files = files.slice(0, room); }
+  var chain = Promise.resolve();
+  var failed = false;
+  files.forEach(function(f){
+    chain = chain.then(function(){
+      return fileToPhoto(f).then(function(p){ state.pendingPhotos.push(p); })
+        .catch(function(){ failed = true; });
+    });
+  });
+  chain.then(function(){
+    renderPendingPhotos();
+    toast(failed ? t("badImage") : t("photoAdded"));
+  });
+}
+$("cameraBtn").addEventListener("click", function(){ $("cameraInput").click(); });
+$("galleryBtn").addEventListener("click", function(){ $("galleryInput").click(); });
+$("cameraInput").addEventListener("change", function(e){ handleFiles(e.target.files); e.target.value = ""; });
+$("galleryInput").addEventListener("change", function(e){ handleFiles(e.target.files); e.target.value = ""; });
+</script>
+
+<script>
+"use strict";
+/* ================= Gemini API ================= */
+function geminiError(si, en){ var e = new Error(en); e.si = si; e.en = en; return e; }
+
+var QUESTION_SCHEMA = {
+  type:"OBJECT",
+  properties:{
+    question_si:{type:"STRING"}, question_en:{type:"STRING"},
+    options_si:{type:"ARRAY", items:{type:"STRING"}},
+    options_en:{type:"ARRAY", items:{type:"STRING"}},
+    correct_index:{type:"INTEGER"},
+    explanation_si:{type:"STRING"}, explanation_en:{type:"STRING"}
+  },
+  required:["question_si","question_en","options_si","options_en","correct_index","explanation_si","explanation_en"]
+};
+var LESSON_SCHEMA = {
+  type:"OBJECT",
+  properties:{
+    title_si:{type:"STRING"}, title_en:{type:"STRING"},
+    subject_si:{type:"STRING"}, subject_en:{type:"STRING"},
+    summary_si:{type:"STRING"}, summary_en:{type:"STRING"},
+    key_points:{type:"ARRAY", items:{type:"OBJECT",
+      properties:{si:{type:"STRING"}, en:{type:"STRING"}}, required:["si","en"]}},
+    vocabulary:{type:"ARRAY", items:{type:"OBJECT",
+      properties:{term:{type:"STRING"}, meaning_si:{type:"STRING"}, meaning_en:{type:"STRING"}},
+      required:["term","meaning_si","meaning_en"]}},
+    formulas:{type:"ARRAY", items:{type:"OBJECT",
+      properties:{formula:{type:"STRING"}, explanation_si:{type:"STRING"}, explanation_en:{type:"STRING"}},
+      required:["formula","explanation_si","explanation_en"]}},
+    questions:{type:"ARRAY", items:QUESTION_SCHEMA}
+  },
+  required:["title_si","title_en","subject_si","subject_en","summary_si","summary_en","key_points","vocabulary","formulas","questions"]
+};
+var MORE_QUESTIONS_SCHEMA = {
+  type:"OBJECT",
+  properties:{ questions:{type:"ARRAY", items:QUESTION_SCHEMA} },
+  required:["questions"]
+};
+
+var BILINGUAL_RULES =
+  "Language rules: every *_si field must be written in Sinhala script (සිංහල අකුරෙන්), simple and friendly for a 20-year-old Sri Lankan student. " +
+  "Keep technical terms, units and symbols in English inside the Sinhala text (e.g. voltage, current, torque). " +
+  "Every *_en field must be the same content in simple, clear English. " +
+  "Sinhala and English versions must match each other exactly in meaning. " +
+  "For questions, options_si and options_en must have exactly 4 options each, in the same order, and correct_index (0-3) points to the correct option in both lists. " +
+  "Make wrong options plausible but clearly wrong to someone who understood the lesson. " +
+  "Explanations must say briefly why the correct answer is right.";
+
+function lessonPrompt(subjectHint){
+  return "You are a friendly study helper for a Sri Lankan student doing Mechatronics Technology NVQ Level 5 " +
+    "(electrical technology, electronics, mechanics, maths and related subjects). " +
+    "The attached photo(s) are pages of one day's handwritten or printed lesson notes. Read all pages carefully, in order. " +
+    (subjectHint ? "The student says the subject/topic is: \"" + subjectHint + "\". " : "") +
+    "Create study material ONLY from what is in the notes. Do not invent facts, formulas or values that are not in the notes; " +
+    "if a word is unreadable, work around it instead of guessing wildly. If the notes contain no formulas, return an empty formulas list.\n\n" +
+    "Produce:\n" +
+    "- title: a short title for this lesson.\n" +
+    "- subject: the subject area (e.g. Electrical Technology).\n" +
+    "- summary: a clear summary of the whole lesson, about 120-180 words in each language, explaining the ideas simply.\n" +
+    "- key_points: 5 to 8 most important points to remember for an exam.\n" +
+    "- vocabulary: 6 to 10 important technical words from the notes, each with its meaning.\n" +
+    "- formulas: every formula in the notes, written in plain text (e.g. V = I x R), with a short explanation of the symbols.\n" +
+    "- questions: 6 to 8 multiple-choice questions testing understanding of THIS lesson (not just copying lines), " +
+    "mixing easy recall and small thinking/calculation questions where the notes allow.\n\n" +
+    BILINGUAL_RULES;
+}
+function moreQuestionsPrompt(lesson){
+  var d = lesson.data;
+  var existing = (d.questions || []).map(function(q, i){ return (i+1) + ". " + (q.question_en || q.question_si); }).join("\n");
+  var points = (d.key_points || []).map(function(p){ return "- " + (p.en || p.si); }).join("\n");
+  return "You are a friendly study helper for a Sri Lankan Mechatronics NVQ Level 5 student. " +
+    "Below is a lesson summary. Make 6 NEW multiple-choice questions about this lesson. " +
+    "They must be different from the existing questions listed — test other details or ask in a different way. " +
+    "Base everything only on the summary and key points given.\n\n" +
+    "Lesson title: " + (d.title_en || d.title_si || "") + "\n" +
+    "Summary: " + (d.summary_en || d.summary_si || "") + "\n" +
+    "Key points:\n" + points + "\n\n" +
+    "Existing questions (do not repeat these):\n" + existing + "\n\n" +
+    BILINGUAL_RULES;
+}
+
+function callGemini(parts, schema){
+  var key = (localStorage.getItem(LS_KEY) || "").trim();
+  if(!key) return Promise.reject(geminiError(UI.needKey.si, UI.needKey.en));
+  var model = (localStorage.getItem(LS_MODEL) || DEFAULT_MODEL).trim().replace(/^models\//, "") || DEFAULT_MODEL;
+  var url = "https://generativelanguage.googleapis.com/v1beta/models/" + encodeURIComponent(model) + ":generateContent";
+
+  function attempt(withSchema){
+    var generationConfig = { responseMimeType: "application/json", maxOutputTokens: 16384 };
+    if(withSchema) generationConfig.responseSchema = schema;
+    var controller = ("AbortController" in window) ? new AbortController() : null;
+    var timer = controller ? setTimeout(function(){ controller.abort(); }, 150000) : null;
+    return fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "x-goog-api-key": key },
+      body: JSON.stringify({ contents: [{ role: "user", parts: parts }], generationConfig: generationConfig }),
+      signal: controller ? controller.signal : undefined
+    }).then(function(res){
+      if(timer) clearTimeout(timer);
+      return res.text().then(function(text){
+        var json = null;
+        try{ json = JSON.parse(text); }catch(e){}
+        if(!res.ok){
+          var msg = (json && json.error && json.error.message) ? json.error.message : "";
+          var err = httpError(res.status, msg);
+          err.status = res.status; err.apiMessage = msg;
+          throw err;
+        }
+        return json;
+      });
+    }, function(networkErr){
+      if(timer) clearTimeout(timer);
+      if(networkErr && networkErr.name === "AbortError"){
+        throw geminiError("වෙලාව ගොඩක් ගියා. Internet එක බලලා ආයෙ try කරන්න.",
+                          "That took too long. Check your internet and try again.");
+      }
+      throw geminiError("Internet එකට connect වෙන්න බැරි වුණා. Data/Wi-Fi බලලා ආයෙ try කරන්න.",
+                        "Couldn't connect to the internet. Check your data/Wi-Fi and try again.");
+    });
+  }
+
+  return attempt(true).catch(function(err){
+    /* If this model rejects the schema, retry once in plain JSON mode. */
+    if(err.status === 400 && /schema/i.test(err.apiMessage || "")) return attempt(false);
+    throw err;
+  }).then(function(json){
+    if(json && json.promptFeedback && json.promptFeedback.blockReason){
+      throw geminiError("Google එක මේ photo එක process කරන්න බෑ කිව්වා. වෙන photo එකක් දාලා බලන්න.",
+                        "Google couldn't process this photo. Try a different photo.");
+    }
+    var cand = json && json.candidates && json.candidates[0];
+    var text = "";
+    if(cand && cand.content && cand.content.parts){
+      text = cand.content.parts.map(function(p){ return p.text || ""; }).join("");
+    }
+    if(!text){
+      throw geminiError("උත්තරයක් ආවේ නෑ. ආයෙ try කරන්න.",
+                        "No answer came back. Please try again.");
+    }
+    text = text.replace(/^\s*```(?:json)?/i, "").replace(/```\s*$/, "").trim();
+    try{ return JSON.parse(text); }
+    catch(e){
+      throw geminiError("උත්තරය කියවන්න බැරි වුණා. ආයෙ try කරන්න.",
+                        "Couldn't read the answer. Please try again.");
+    }
+  });
+}
+function httpError(status, msg){
+  var low = (msg || "").toLowerCase();
+  if(status === 400 && (low.indexOf("api key") >= 0 || low.indexOf("api_key") >= 0)){
+    return geminiError("API key එක වැරදියි වගේ. Settings වල key එක හරිද බලන්න.",
+                       "The API key looks wrong. Check it in Settings.");
+  }
+  if(status === 401 || status === 403){
+    return geminiError("API key එක වැඩ කරන්නේ නෑ. Key එක හරිද, restrict කරලාද බලන්න. අලුත් key එකක් හදලා දාලා බලන්නත් පුළුවන්.",
+                       "The API key isn't working. Check it, or create a fresh key and add that.");
+  }
+  if(status === 404){
+    return geminiError("Model එක හම්බවුණේ නෑ. Settings වල model නම හරිද බලන්න (උදා: " + DEFAULT_MODEL + ").",
+                       "Model not found. Check the model name in Settings (e.g. " + DEFAULT_MODEL + ").");
+  }
+  if(status === 429){
+    return geminiError("Free quota එක ඉවරයි වගේ, නැත්නම් ඉක්මනට වැඩියි. ටික වෙලාවකින් ආයෙ try කරන්න. Settings වල model එක gemini-3.5-flash-lite කියලා වෙනස් කරලා බලන්නත් පුළුවන්.",
+                       "Free quota may be used up, or requests are too fast. Wait a bit and try again, or switch the model in Settings to gemini-3.5-flash-lite.");
+  }
+  if(status >= 500){
+    return geminiError("Google පැත්තේ පොඩි අවුලක්. ටික වෙලාවකින් ආයෙ try කරන්න.",
+                       "Google's side has a hiccup. Try again in a little while.");
+  }
+  return geminiError("මොකක්හරි අවුලක් වුණා (" + status + "). ආයෙ try කරන්න.",
+                     "Something went wrong (" + status + "). Please try again.");
+}
+function showError(el, err){
+  var si = (err && err.si) || "මොකක්හරි අවුලක් වුණා. ආයෙ try කරන්න.";
+  var en = (err && err.en) || "Something went wrong. Please try again.";
+  el.innerHTML = bi(si, en);
+  el.classList.add("show");
+}
+function hideError(el){ el.classList.remove("show"); el.innerHTML = ""; }
+
+function normalizeQuestions(list){
+  if(!Array.isArray(list)) return [];
+  return list.filter(function(q){
+    return q && Array.isArray(q.options_si) && Array.isArray(q.options_en) &&
+           q.options_si.length === 4 && q.options_en.length === 4 &&
+           (q.question_si || q.question_en);
+  }).map(function(q){
+    var ci = Number(q.correct_index);
+    if(!(ci >= 0 && ci <= 3)) ci = 0;
+    return {
+      question_si: q.question_si || "", question_en: q.question_en || "",
+      options_si: q.options_si, options_en: q.options_en,
+      correct_index: ci,
+      explanation_si: q.explanation_si || "", explanation_en: q.explanation_en || ""
+    };
+  });
+}
+function normalizeLessonData(raw){
+  if(!raw || typeof raw !== "object") return null;
+  var data = {
+    title_si: raw.title_si || "", title_en: raw.title_en || "",
+    subject_si: raw.subject_si || "", subject_en: raw.subject_en || "",
+    summary_si: raw.summary_si || "", summary_en: raw.summary_en || "",
+    key_points: Array.isArray(raw.key_points) ? raw.key_points.filter(function(p){ return p && (p.si || p.en); }) : [],
+    vocabulary: Array.isArray(raw.vocabulary) ? raw.vocabulary.filter(function(v){ return v && v.term; }) : [],
+    formulas: Array.isArray(raw.formulas) ? raw.formulas.filter(function(f){ return f && f.formula; }) : [],
+    questions: normalizeQuestions(raw.questions)
+  };
+  if(!data.summary_si && !data.summary_en) return null;
+  if(data.questions.length < 3) return null;
+  return data;
+}
+
+/* ================= generate lesson ================= */
+$("generateBtn").addEventListener("click", function(){
+  if(state.generating) return;
+  hideError($("genError"));
+  if(!localStorage.getItem(LS_KEY)){
+    showError($("genError"), geminiError(UI.needKey.si, UI.needKey.en));
+    showView("settings");
+    toast(t("needKey"));
+    return;
+  }
+  if(!state.pendingPhotos.length){
+    showError($("genError"), geminiError(UI.needPhoto.si, UI.needPhoto.en));
+    toast(t("needPhoto"));
+    return;
+  }
+  var subjectHint = $("lessonSubject").value.trim();
+  var date = $("lessonDate").value || todayStr();
+  var parts = [{ text: lessonPrompt(subjectHint) }];
+  state.pendingPhotos.forEach(function(p, i){
+    parts.push({ text: "Note page " + (i + 1) + " of " + state.pendingPhotos.length + ":" });
+    parts.push({ inline_data: { mime_type: p.mime, data: p.dataUrl.split(",")[1] } });
+  });
+
+  setGenerating(true);
+  callGemini(parts, LESSON_SCHEMA).then(function(raw){
+    var data = normalizeLessonData(raw);
+    if(!data){
+      throw geminiError("පාඩම හරියට කියවන්න බැරි වුණා. පැහැදිලි photo එකක් දාලා ආයෙ try කරන්න.",
+                        "Couldn't read the lesson properly. Try a clearer photo.");
+    }
+    var lesson = {
+      id: "lesson-" + Date.now() + "-" + Math.random().toString(36).slice(2, 8),
+      createdAt: Date.now(),
+      date: date,
+      subjectInput: subjectHint,
+      photos: state.pendingPhotos.slice(),
+      data: data,
+      bestScore: null
+    };
+    return idbPut(lesson).then(function(){
+      state.lessons.unshift(lesson);
+      state.pendingPhotos = [];
+      renderPendingPhotos();
+      $("lessonSubject").value = "";
+      openLesson(lesson.id);
+      toast(t("lessonSaved"));
+    });
+  }).catch(function(err){
+    showError($("genError"), err);
+  }).then(function(){
+    setGenerating(false);
+  });
+});
+function setGenerating(on){
+  state.generating = on;
+  var btn = $("generateBtn");
+  btn.disabled = on;
+  btn.innerHTML = on
+    ? '<span class="spinner" aria-hidden="true"></span>' + esc(t("generating"))
+    : esc(t("generateBtn"));
+  $("genStatus").textContent = on ? t("generating") : "";
+}
+function todayStr(){
+  var d = new Date();
+  var m = String(d.getMonth() + 1).padStart(2, "0");
+  var day = String(d.getDate()).padStart(2, "0");
+  return d.getFullYear() + "-" + m + "-" + day;
+}
+</script>
+
+<script>
+"use strict";
+/* ================= library ================= */
+function lessonTitle(lesson){
+  var d = lesson.data || {};
+  if(state.lang === "en") return d.title_en || d.title_si || lesson.subjectInput || lesson.date;
+  return d.title_si || d.title_en || lesson.subjectInput || lesson.date;
+}
+function lessonSubject(lesson){
+  var d = lesson.data || {};
+  if(state.lang === "en") return d.subject_en || d.subject_si || lesson.subjectInput || "";
+  return d.subject_si || d.subject_en || lesson.subjectInput || "";
+}
+function renderLibrary(){
+  var list = $("lessonList");
+  if(!list) return;
+  var q = ($("searchInput").value || "").trim().toLowerCase();
+  var items = state.lessons.filter(function(lesson){
+    if(!q) return true;
+    var d = lesson.data || {};
+    var hay = [d.title_si, d.title_en, d.subject_si, d.subject_en, d.summary_si, d.summary_en,
+               lesson.subjectInput, lesson.date].join(" ").toLowerCase();
+    return hay.indexOf(q) >= 0;
+  });
+  if(!state.lessons.length){
+    list.innerHTML = '<div class="card flat empty"><span class="big-ico" aria-hidden="true">📖</span>' +
+      bi(UI.emptyLibrary.si, UI.emptyLibrary.en) + "</div>";
+    return;
+  }
+  if(!items.length){
+    list.innerHTML = '<div class="card flat empty"><span class="big-ico" aria-hidden="true">🔍</span>' +
+      bi(UI.noResults.si, UI.noResults.en) + "</div>";
+    return;
+  }
+  list.innerHTML = items.map(function(lesson){
+    var thumb = lesson.photos && lesson.photos[0]
+      ? '<img src="' + lesson.photos[0].dataUrl + '" alt="" />' : "";
+    var chips = '<span class="chip">📅 ' + esc(lesson.date) + "</span>" +
+      '<span class="chip">❓ ' + (lesson.data.questions || []).length + " " + esc(t("questionsCount")) + "</span>";
+    if(lesson.bestScore){
+      chips += '<span class="chip score">⭐ ' + esc(t("bestScore")) + " " +
+        lesson.bestScore.score + "/" + lesson.bestScore.total + "</span>";
+    }
+    return '<button type="button" class="lesson-card" data-open="' + esc(lesson.id) + '">' + thumb +
+      '<span class="meta"><span class="t">' + esc(lessonTitle(lesson)) + "</span>" +
+      '<span class="s">' + esc(lessonSubject(lesson)) + "</span>" +
+      '<span class="chips">' + chips + "</span></span></button>";
+  }).join("");
+  list.querySelectorAll("[data-open]").forEach(function(b){
+    b.addEventListener("click", function(){ openLesson(b.dataset.open); });
+  });
+}
+$("searchInput").addEventListener("input", renderLibrary);
+
+/* ================= lesson detail + quiz ================= */
+function currentLesson(){
+  return state.lessons.filter(function(l){ return l.id === state.currentLessonId; })[0] || null;
+}
+function openLesson(id){
+  state.currentLessonId = id;
+  state.answers = {};
+  state.checked = false;
+  renderLessonDetail();
+  showView("lesson");
+}
+function secHead(icon, key){
+  return '<div class="sec-head"><span class="ico" aria-hidden="true">' + icon + "</span><div><h2>" +
+    esc(t(key)) + "</h2>" +
+    (state.lang === "both" ? '<span class="en-sub">' + esc(tEn(key)) + "</span>" : "") +
+    "</div></div>";
+}
+function renderLessonDetail(){
+  var lesson = currentLesson();
+  var wrap = $("lessonDetail");
+  if(!lesson){ wrap.innerHTML = ""; return; }
+  var d = lesson.data;
+  var html = "";
+
+  html += "<h1>" + bi(d.title_si || lessonTitle(lesson), d.title_en) + "</h1>";
+  html += '<p class="lead">📅 ' + esc(lesson.date) +
+    (lessonSubject(lesson) ? " · " + esc(lessonSubject(lesson)) : "") + "</p>";
+
+  if(lesson.photos && lesson.photos.length){
+    html += '<div class="lesson-photos">' + lesson.photos.map(function(p, i){
+      return '<img src="' + p.dataUrl + '" alt="Note photo ' + (i + 1) + '" data-photo="' + i + '" />';
+    }).join("") + "</div>";
+  }
+
+  html += '<div class="card">' + secHead("📝", "summary") +
+    "<p style='margin:0'>" + bi(d.summary_si, d.summary_en) + "</p></div>";
+
+  if(d.key_points.length){
+    html += '<div class="card">' + secHead("⭐", "keyPoints") + '<ul class="points">' +
+      d.key_points.map(function(p){ return "<li>" + bi(p.si, p.en) + "</li>"; }).join("") +
+      "</ul></div>";
+  }
+
+  if(d.vocabulary.length){
+    html += '<div class="card">' + secHead("🔤", "vocabulary") +
+      d.vocabulary.map(function(v){
+        return '<div class="vocab-row"><span class="term">' + esc(v.term) + "</span> — " +
+          bi(v.meaning_si, v.meaning_en) + "</div>";
+      }).join("") + "</div>";
+  }
+
+  html += '<div class="card">' + secHead("🧮", "formulas");
+  if(d.formulas.length){
+    html += d.formulas.map(function(f){
+      return '<div class="formula-row"><div class="formula">' + esc(f.formula) + "</div>" +
+        bi(f.explanation_si, f.explanation_en) + "</div>";
+    }).join("");
+  } else {
+    html += "<p style='margin:0'>" + bi(UI.noFormulas.si, UI.noFormulas.en) + "</p>";
+  }
+  html += "</div>";
+
+  html += secHead("❓", "quiz");
+  html += '<div class="score-banner" id="scoreBanner"></div>';
+  html += d.questions.map(function(q, qi){
+    var opts = [0,1,2,3].map(function(oi){
+      var letter = "ABCD"[oi];
+      var label;
+      if(state.lang === "en") label = esc(q.options_en[oi] || q.options_si[oi]);
+      else if(state.lang === "si") label = esc(q.options_si[oi] || q.options_en[oi]);
+      else label = esc(q.options_si[oi]) + '<span class="en-sub">' + esc(q.options_en[oi]) + "</span>";
+      return '<button type="button" class="opt" data-q="' + qi + '" data-o="' + oi + '">' +
+        '<span class="letter">' + letter + '</span><span>' + label + "</span></button>";
+    }).join("");
+    return '<div class="q-card" id="qcard-' + qi + '">' +
+      '<div class="q-num">' + esc(t("question")) + " " + (qi + 1) + " / " + d.questions.length + "</div>" +
+      '<div class="q-text">' + bi(q.question_si, q.question_en) + "</div>" + opts +
+      '<div class="explain" id="explain-' + qi + '"></div></div>';
+  }).join("");
+
+  html += '<button type="button" class="btn primary big" id="checkBtn">' + esc(t("checkAnswers")) + "</button>";
+  html += '<div class="btn-row" style="margin-top:12px">' +
+    '<button type="button" class="btn" id="retryBtn">' + esc(t("retryQuiz")) + "</button>" +
+    '<button type="button" class="btn" id="moreBtn">' + esc(t("moreQuestions")) + "</button></div>";
+  html += '<div class="error-box" id="moreError" role="alert"></div>';
+  html += '<div class="btn-row" style="margin-top:22px">' +
+    '<button type="button" class="btn danger" id="deleteBtn">' + esc(t("deleteLesson")) + "</button></div>";
+
+  wrap.innerHTML = html;
+
+  wrap.querySelectorAll("[data-photo]").forEach(function(img){
+    img.addEventListener("click", function(){
+      $("lightboxImg").src = lesson.photos[Number(img.dataset.photo)].dataUrl;
+      $("lightbox").classList.add("show");
+    });
+  });
+  wrap.querySelectorAll(".opt").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      if(state.checked) return;
+      var qi = Number(btn.dataset.q), oi = Number(btn.dataset.o);
+      state.answers[qi] = oi;
+      wrap.querySelectorAll('.opt[data-q="' + qi + '"]').forEach(function(b){
+        b.classList.toggle("selected", Number(b.dataset.o) === oi);
+      });
+    });
+  });
+  /* restore selections after a language switch re-render */
+  Object.keys(state.answers).forEach(function(qi){
+    var btn = wrap.querySelector('.opt[data-q="' + qi + '"][data-o="' + state.answers[qi] + '"]');
+    if(btn) btn.classList.add("selected");
+  });
+  if(state.checked) paintResults(false);
+
+  $("checkBtn").addEventListener("click", function(){ paintResults(true); });
+  $("retryBtn").addEventListener("click", function(){
+    state.answers = {};
+    state.checked = false;
+    renderLessonDetail();
+  });
+  $("moreBtn").addEventListener("click", makeMoreQuestions);
+  $("deleteBtn").addEventListener("click", function(){
+    askConfirm(t("deleteTitle"), t("deleteBody"), t("confirmDelete"), function(){
+      idbDelete(lesson.id).then(function(){
+        state.lessons = state.lessons.filter(function(l){ return l.id !== lesson.id; });
+        state.currentLessonId = null;
+        renderLibrary();
+        showView("library");
+        toast(t("lessonDeleted"));
+      });
+    });
+  });
+}
+function paintResults(saveScore){
+  var lesson = currentLesson();
+  if(!lesson) return;
+  state.checked = true;
+  var d = lesson.data;
+  var score = 0;
+  d.questions.forEach(function(q, qi){
+    var picked = state.answers[qi];
+    var isCorrect = picked === q.correct_index;
+    if(isCorrect) score++;
+    document.querySelectorAll('.opt[data-q="' + qi + '"]').forEach(function(btn){
+      var oi = Number(btn.dataset.o);
+      btn.classList.remove("selected");
+      if(oi === q.correct_index) btn.classList.add("correct");
+      else if(oi === picked) btn.classList.add("wrong");
+    });
+    var ex = $("explain-" + qi);
+    if(ex){
+      var verdict = picked === undefined
+        ? '<b class="verdict-bad">' + esc(t("notAnswered")) + ".</b> "
+        : isCorrect
+          ? '<b class="verdict-good">' + esc(t("correct")) + "</b> "
+          : '<b class="verdict-bad">' + esc(t("wrong")) + ".</b> ";
+      var correctLabel = state.lang === "en" ? q.options_en[q.correct_index] : q.options_si[q.correct_index];
+      ex.innerHTML = verdict +
+        (isCorrect ? "" : esc(t("correctAnswerIs")) + ": <b>" + "ABCD"[q.correct_index] + ". " + esc(correctLabel) + "</b><br>") +
+        bi(q.explanation_si, q.explanation_en);
+      ex.classList.add("show");
+    }
+  });
+  var banner = $("scoreBanner");
+  if(banner){
+    var pct = d.questions.length ? Math.round(score / d.questions.length * 100) : 0;
+    var cheer = pct === 100 ? "🏆" : pct >= 70 ? "🎉" : pct >= 40 ? "💪" : "📖";
+    banner.innerHTML = "<div>" + esc(t("yourScore")) + '</div><div class="score">' + cheer + " " +
+      score + " / " + d.questions.length + "</div>" +
+      (state.lang === "both" ? '<span class="en-sub">' + esc(tEn("yourScore")) + "</span>" : "");
+    banner.classList.add("show");
+  }
+  if(saveScore){
+    var prev = lesson.bestScore;
+    var better = !prev || (score / d.questions.length) > (prev.score / prev.total) ||
+                 ((score / d.questions.length) === (prev.score / prev.total) && score > prev.score);
+    if(better){
+      lesson.bestScore = { score: score, total: d.questions.length, at: Date.now() };
+      idbPut(lesson).then(renderLibrary).catch(function(){});
+    }
+    var first = $("scoreBanner");
+    if(first) first.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+}
+function makeMoreQuestions(){
+  var lesson = currentLesson();
+  if(!lesson || state.generating) return;
+  hideError($("moreError"));
+  if(!localStorage.getItem(LS_KEY)){
+    showError($("moreError"), geminiError(UI.needKey.si, UI.needKey.en));
+    showView("settings");
+    return;
+  }
+  var btn = $("moreBtn");
+  state.generating = true;
+  btn.disabled = true;
+  btn.innerHTML = '<span class="spinner" aria-hidden="true"></span>' + esc(t("makingMore"));
+  callGemini([{ text: moreQuestionsPrompt(lesson) }], MORE_QUESTIONS_SCHEMA).then(function(raw){
+    var fresh = normalizeQuestions(raw && raw.questions);
+    if(fresh.length < 3){
+      throw geminiError("අලුත් ප්‍රශ්න හදන්න බැරි වුණා. ආයෙ try කරන්න.",
+                        "Couldn't make new questions. Please try again.");
+    }
+    lesson.data.questions = lesson.data.questions.concat(fresh);
+    return idbPut(lesson).then(function(){
+      state.checked = false;
+      renderLessonDetail();
+      var cards = document.querySelectorAll(".q-card");
+      var target = cards[cards.length - fresh.length];
+      if(target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }).catch(function(err){
+    showError($("moreError"), err);
+  }).then(function(){
+    state.generating = false;
+    var b = $("moreBtn");
+    if(b){ b.disabled = false; b.innerHTML = esc(t("moreQuestions")); }
+  });
+}
+
+/* ================= confirm modal + lightbox ================= */
+function askConfirm(title, body, okLabel, action){
+  $("confirmTitle").textContent = title;
+  $("confirmBody").textContent = body;
+  $("confirmOk").textContent = okLabel;
+  state.confirmAction = action;
+  $("confirmBack").classList.add("show");
+}
+$("confirmCancel").addEventListener("click", function(){
+  $("confirmBack").classList.remove("show");
+  state.confirmAction = null;
+});
+$("confirmOk").addEventListener("click", function(){
+  $("confirmBack").classList.remove("show");
+  if(state.confirmAction) state.confirmAction();
+  state.confirmAction = null;
+});
+$("confirmBack").addEventListener("click", function(e){
+  if(e.target === $("confirmBack")) $("confirmBack").classList.remove("show");
+});
+$("lightboxClose").addEventListener("click", function(){ $("lightbox").classList.remove("show"); });
+$("lightbox").addEventListener("click", function(e){
+  if(e.target === $("lightbox")) $("lightbox").classList.remove("show");
+});
+
+/* ================= settings ================= */
+$("toggleKeyBtn").addEventListener("click", function(){
+  var input = $("apiKeyInput");
+  input.type = input.type === "password" ? "text" : "password";
+  applyChrome();
+});
+$("saveSettingsBtn").addEventListener("click", function(){
+  hideError($("settingsError"));
+  var key = $("apiKeyInput").value.trim();
+  var model = $("modelInput").value.trim().replace(/^models\//, "");
+  if(key) localStorage.setItem(LS_KEY, key);
+  localStorage.setItem(LS_MODEL, model || DEFAULT_MODEL);
+  $("modelInput").value = model || DEFAULT_MODEL;
+  $("apiKeyInput").value = "";
+  $("apiKeyInput").type = "password";
+  applyChrome();
+  toast(t("settingsSaved"));
+  if(localStorage.getItem(LS_KEY)) showView("home");
+});
+$("removeKeyBtn").addEventListener("click", function(){
+  askConfirm(
+    state.lang === "en" ? "Remove the API key?" : "API key එක අයින් කරන්නද?",
+    state.lang === "en" ? "You can add it again any time from Google AI Studio."
+                        : "ඕනේ වෙලාවක Google AI Studio එකෙන් ආයෙ දාගන්න පුළුවන්.",
+    t("removeKey"),
+    function(){
+      localStorage.removeItem(LS_KEY);
+      applyChrome();
+      toast(t("keyMissing"));
+    }
+  );
+});
+
+/* ================= init ================= */
+(function init(){
+  $("lessonDate").value = todayStr();
+  $("modelInput").value = localStorage.getItem(LS_MODEL) || DEFAULT_MODEL;
+  applyChrome();
+  renderPendingPhotos();
+  loadLessons();
+  showView("home");
+})();
+</script>
+
+<script>
+"use strict";
+/* ================= expenses (food + extra, stored on this phone only) ================= */
+var EXP_CATEGORIES = [
+  { id:"transport",  icon:"🚌", ui:"catTransport" },
+  { id:"stationery", icon:"✏️", ui:"catStationery" },
+  { id:"phone",      icon:"📱", ui:"catPhone" },
+  { id:"hostel",     icon:"🏠", ui:"catHostel" },
+  { id:"other",      icon:"📦", ui:"catOther" }
+];
+var MEALS = [
+  { id:"breakfast", input:"expBreakfast", icon:"🌅", ui:"breakfastShort" },
+  { id:"lunch",     input:"expLunch",     icon:"☀️", ui:"lunchShort" },
+  { id:"dinner",    input:"expDinner",    icon:"🌙", ui:"dinnerShort" },
+  { id:"snacks",    input:"expSnacks",    icon:"🍵", ui:"snacksShort" }
+];
+function categoryOf(id){
+  return EXP_CATEGORIES.filter(function(c){ return c.id === id; })[0] || EXP_CATEGORIES[EXP_CATEGORIES.length - 1];
+}
+function fmtRs(n){
+  n = Number(n) || 0;
+  var opts = (n % 1 === 0) ? { maximumFractionDigits: 0 } : { minimumFractionDigits: 2, maximumFractionDigits: 2 };
+  return "Rs. " + n.toLocaleString("en-US", opts);
+}
+function fmtDateLabel(dateStr){
+  var parts = String(dateStr || "").split("-");
+  if(parts.length !== 3) return dateStr || "";
+  var d = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+  try{
+    return d.toLocaleDateString(state.lang === "en" ? "en-GB" : "si-LK",
+      { weekday:"short", day:"numeric", month:"short", year:"numeric" });
+  }catch(e){ return dateStr; }
+}
+function foodTotalOf(e){
+  return (Number(e.breakfast)||0) + (Number(e.lunch)||0) + (Number(e.dinner)||0) + (Number(e.snacks)||0);
+}
+function entryTotal(e){ return e.type === "food" ? foodTotalOf(e) : (Number(e.amount)||0); }
+function findFood(date){
+  return state.expenses.filter(function(e){ return e.type === "food" && e.date === date; })[0] || null;
+}
+function selectedMonth(){
+  var v = $("expenseMonth").value;
+  if(!v){ v = todayStr().slice(0, 7); $("expenseMonth").value = v; }
+  return v;
+}
+
+/* ---- IndexedDB: expenses store ---- */
+function idbExpensesAll(){
+  return openDb().then(function(db){
+    return new Promise(function(resolve, reject){
+      var req = db.transaction("expenses","readonly").objectStore("expenses").getAll();
+      req.onsuccess = function(){ resolve(req.result || []); };
+      req.onerror = function(){ reject(req.error); };
+    });
+  });
+}
+function idbPutExpense(entry){
+  return openDb().then(function(db){
+    return new Promise(function(resolve, reject){
+      var tx = db.transaction("expenses","readwrite");
+      tx.objectStore("expenses").put(entry);
+      tx.oncomplete = function(){ resolve(); };
+      tx.onerror = function(){ reject(tx.error); };
+    });
+  });
+}
+function idbDeleteExpense(id){
+  return openDb().then(function(db){
+    return new Promise(function(resolve, reject){
+      var tx = db.transaction("expenses","readwrite");
+      tx.objectStore("expenses").delete(id);
+      tx.oncomplete = function(){ resolve(); };
+      tx.onerror = function(){ reject(tx.error); };
+    });
+  });
+}
+function loadExpenses(){
+  return idbExpensesAll().then(function(list){
+    state.expenses = list;
+    loadFoodForDate();
+    renderExpenses();
+  }).catch(function(){ state.expenses = []; renderExpenses(); });
+}
+function upsertExpense(entry){
+  var i = state.expenses.findIndex(function(e){ return e.id === entry.id; });
+  if(i >= 0) state.expenses[i] = entry; else state.expenses.push(entry);
+}
+
+/* ---- food form ---- */
+function mealAmount(inputId){
+  var n = parseFloat($(inputId).value);
+  return (isFinite(n) && n > 0) ? n : 0;
+}
+function updateFoodDayTotal(){
+  var total = MEALS.reduce(function(sum, m){ return sum + mealAmount(m.input); }, 0);
+  $("foodDayTotal").innerHTML = esc(t("dayFoodTotal")) + ': <span class="amt">' + esc(fmtRs(total)) + "</span>";
+}
+function updateFoodFormState(){
+  var existing = findFood($("expFoodDate").value);
+  $("saveFoodBtn").innerHTML = esc(t(existing ? "updateFood" : "saveFood"));
+  $("deleteFoodRow").classList.toggle("hidden", !existing);
+  $("deleteFoodBtn").innerHTML = esc(t("deleteFood"));
+  $("foodExistsHint").classList.toggle("hidden", !existing);
+  updateFoodDayTotal();
+}
+function loadFoodForDate(){
+  var existing = findFood($("expFoodDate").value);
+  MEALS.forEach(function(m){
+    var v = existing ? (Number(existing[m.id]) || 0) : 0;
+    $(m.input).value = v > 0 ? String(v) : "";
+  });
+  updateFoodFormState();
+}
+$("expFoodDate").addEventListener("change", loadFoodForDate);
+MEALS.forEach(function(m){ $(m.input).addEventListener("input", updateFoodDayTotal); });
+
+$("saveFoodBtn").addEventListener("click", function(){
+  var date = $("expFoodDate").value || todayStr();
+  var entry = {
+    id: "food-" + date, type: "food", date: date,
+    breakfast: mealAmount("expBreakfast"), lunch: mealAmount("expLunch"),
+    dinner: mealAmount("expDinner"), snacks: mealAmount("expSnacks"),
+    updatedAt: Date.now()
+  };
+  if(foodTotalOf(entry) <= 0){ toast(t("needFoodAmount")); return; }
+  var prev = findFood(date);
+  entry.createdAt = prev ? (prev.createdAt || Date.now()) : Date.now();
+  idbPutExpense(entry).then(function(){
+    upsertExpense(entry);
+    $("expenseMonth").value = date.slice(0, 7);
+    renderExpenses();
+    toast(t("foodSaved"));
+  }).catch(function(){ toast(t("needFoodAmount")); });
+});
+function deleteFoodEntry(date){
+  askConfirm(t("deleteExpenseTitle"), t("deleteExpenseBody"), t("confirmDelete"), function(){
+    idbDeleteExpense("food-" + date).then(function(){
+      state.expenses = state.expenses.filter(function(e){ return e.id !== "food-" + date; });
+      if($("expFoodDate").value === date) loadFoodForDate();
+      renderExpenses();
+      toast(t("foodDeleted"));
+    });
+  });
+}
+$("deleteFoodBtn").addEventListener("click", function(){ deleteFoodEntry($("expFoodDate").value); });
+
+/* ---- extra expense form ---- */
+function resetExtraForm(){
+  state.editingExtraId = null;
+  $("expAmount").value = "";
+  $("expNote").value = "";
+  $("expExtraDate").value = todayStr();
+  renderExpenses();
+}
+$("saveExtraBtn").addEventListener("click", function(){
+  var amount = mealAmount("expAmount");
+  if(amount <= 0){ toast(t("needExtraAmount")); $("expAmount").focus(); return; }
+  var date = $("expExtraDate").value || todayStr();
+  var editing = state.editingExtraId
+    ? state.expenses.filter(function(e){ return e.id === state.editingExtraId; })[0] : null;
+  var entry = {
+    id: editing ? editing.id : "extra-" + Date.now() + "-" + Math.random().toString(36).slice(2, 8),
+    type: "extra", date: date, amount: amount,
+    category: $("expCategory").value || "other",
+    note: $("expNote").value.trim(),
+    createdAt: editing ? (editing.createdAt || Date.now()) : Date.now(),
+    updatedAt: Date.now()
+  };
+  idbPutExpense(entry).then(function(){
+    upsertExpense(entry);
+    $("expenseMonth").value = date.slice(0, 7);
+    resetExtraForm();
+    toast(t("extraSaved"));
+  }).catch(function(){ toast(t("needExtraAmount")); });
+});
+$("cancelExtraBtn").addEventListener("click", resetExtraForm);
+function editExtraEntry(id){
+  var e = state.expenses.filter(function(x){ return x.id === id; })[0];
+  if(!e) return;
+  state.editingExtraId = id;
+  $("expExtraDate").value = e.date;
+  $("expAmount").value = String(Number(e.amount) || "");
+  $("expCategory").value = e.category || "other";
+  $("expNote").value = e.note || "";
+  renderExpenses();
+  $("extraFormCard").scrollIntoView({ behavior:"smooth", block:"start" });
+  $("expAmount").focus();
+}
+function deleteExtraEntry(id){
+  askConfirm(t("deleteExpenseTitle"), t("deleteExpenseBody"), t("confirmDelete"), function(){
+    idbDeleteExpense(id).then(function(){
+      state.expenses = state.expenses.filter(function(e){ return e.id !== id; });
+      if(state.editingExtraId === id) resetExtraForm(); else renderExpenses();
+      toast(t("extraDeleted"));
+    });
+  });
+}
+
+/* ---- month picker ---- */
+function shiftMonth(delta){
+  var parts = selectedMonth().split("-");
+  var d = new Date(Number(parts[0]), Number(parts[1]) - 1 + delta, 1);
+  $("expenseMonth").value = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0");
+  renderExpenses();
+}
+$("prevMonthBtn").addEventListener("click", function(){ shiftMonth(-1); });
+$("nextMonthBtn").addEventListener("click", function(){ shiftMonth(1); });
+$("expenseMonth").addEventListener("change", renderExpenses);
+
+/* ---- render summary, breakdown and daily list ---- */
+function renderExpenses(){
+  if(!$("expenseMonth")) return;
+  /* category options, keeping the current choice */
+  var catSel = $("expCategory");
+  var chosen = catSel.value || "transport";
+  catSel.innerHTML = EXP_CATEGORIES.map(function(c){
+    return '<option value="' + c.id + '">' + esc(t(c.ui)) + "</option>";
+  }).join("");
+  catSel.value = EXP_CATEGORIES.some(function(c){ return c.id === chosen; }) ? chosen : "transport";
+
+  $("saveExtraBtn").innerHTML = esc(t(state.editingExtraId ? "updateExtra" : "addExtra"));
+  $("cancelExtraRow").classList.toggle("hidden", !state.editingExtraId);
+  $("cancelExtraBtn").innerHTML = esc(t("cancelEdit"));
+  updateFoodFormState();
+
+  var month = selectedMonth();
+  var entries = state.expenses.filter(function(e){ return String(e.date || "").slice(0, 7) === month; });
+  var foodEntries = entries.filter(function(e){ return e.type === "food"; });
+  var extraEntries = entries.filter(function(e){ return e.type === "extra"; });
+  var foodTotal = foodEntries.reduce(function(s, e){ return s + foodTotalOf(e); }, 0);
+  var extraTotal = extraEntries.reduce(function(s, e){ return s + (Number(e.amount)||0); }, 0);
+  var total = foodTotal + extraTotal;
+
+  var byDay = {};
+  entries.forEach(function(e){ byDay[e.date] = (byDay[e.date] || 0) + entryTotal(e); });
+  var days = Object.keys(byDay).sort().reverse();
+  var avg = days.length ? Math.round(total / days.length) : 0;
+  var highestDate = null, highestAmt = 0;
+  days.forEach(function(d){ if(byDay[d] > highestAmt){ highestAmt = byDay[d]; highestDate = d; } });
+
+  function stat(uiKey, value, sub){
+    return '<div class="stat"><div class="lbl">' + bi(UI[uiKey].si, UI[uiKey].en) + '</div>' +
+      '<div class="val">' + esc(value) + "</div>" +
+      (sub ? '<div class="sub">' + sub + "</div>" : "") + "</div>";
+  }
+  $("expenseSummary").innerHTML =
+    '<div class="exp-total"><div class="lbl">' + bi(UI.monthTotal.si, UI.monthTotal.en) + "</div>" +
+    '<div class="amt">' + esc(fmtRs(total)) + "</div></div>" +
+    '<div class="stat-grid">' +
+      stat("foodTotal", fmtRs(foodTotal)) +
+      stat("extraTotal", fmtRs(extraTotal)) +
+      stat("avgPerDay", fmtRs(avg),
+        bi(days.length + " " + UI.daysEntered.si, days.length + " " + UI.daysEntered.en)) +
+      stat("highestDay", highestDate ? fmtRs(highestAmt) : "—",
+        highestDate ? esc(fmtDateLabel(highestDate)) : "") +
+    "</div>";
+
+  /* breakdown: meals + extra categories */
+  var items = [];
+  MEALS.forEach(function(m){
+    var amt = foodEntries.reduce(function(s, e){ return s + (Number(e[m.id])||0); }, 0);
+    if(amt > 0) items.push({ label: m.icon + " " + t(m.ui), amount: amt, extra: false });
+  });
+  EXP_CATEGORIES.forEach(function(c){
+    var amt = extraEntries.filter(function(e){ return e.category === c.id; })
+      .reduce(function(s, e){ return s + (Number(e.amount)||0); }, 0);
+    if(amt > 0) items.push({ label: t(c.ui), amount: amt, extra: true });
+  });
+  items.sort(function(a, b){ return b.amount - a.amount; });
+  var maxAmt = items.length ? items[0].amount : 0;
+  $("expenseBreakdown").innerHTML = items.length
+    ? '<h3 style="margin-top:16px">' + bi(UI.breakdown.si, UI.breakdown.en) + "</h3>" +
+      items.map(function(it){
+        var pct = total > 0 ? Math.round(it.amount / total * 100) : 0;
+        var width = maxAmt > 0 ? Math.max(4, Math.round(it.amount / maxAmt * 100)) : 0;
+        return '<div class="break-row"><div class="break-top"><span>' + esc(it.label) + "</span>" +
+          '<span class="amt">' + esc(fmtRs(it.amount)) + " · " + pct + '%</span></div>' +
+          '<div class="break-bar' + (it.extra ? " extra" : "") + '"><span style="width:' + width + '%"></span></div></div>';
+      }).join("")
+    : "";
+
+  /* daily list */
+  var list = $("expenseList");
+  if(!entries.length){
+    list.innerHTML = '<div class="card flat empty"><span class="big-ico" aria-hidden="true">💰</span>' +
+      bi(UI.emptyExpenses.si, UI.emptyExpenses.en) + "</div>";
+    return;
+  }
+  list.innerHTML = days.map(function(date){
+    var dayEntries = entries.filter(function(e){ return e.date === date; });
+    var food = dayEntries.filter(function(e){ return e.type === "food"; })[0];
+    var extras = dayEntries.filter(function(e){ return e.type === "extra"; })
+      .sort(function(a, b){ return (a.createdAt||0) - (b.createdAt||0); });
+    var rows = "";
+    if(food){
+      var detail = MEALS.filter(function(m){ return (Number(food[m.id])||0) > 0; })
+        .map(function(m){ return t(m.ui) + " " + fmtRs(food[m.id]); }).join(" · ");
+      rows += '<div class="exp-row"><span class="ico" aria-hidden="true">🍚</span>' +
+        '<span class="meta"><span class="t">' + esc(t("foodTotal")) + "</span>" +
+        '<span class="s">' + esc(detail) + "</span></span>" +
+        '<span class="amt">' + esc(fmtRs(foodTotalOf(food))) + "</span>" +
+        '<button type="button" class="icon-btn" data-edit-food="' + esc(date) + '" aria-label="' + esc(t("editExpense")) + '">✏️</button>' +
+        '<button type="button" class="icon-btn danger" data-del-food="' + esc(date) + '" aria-label="' + esc(t("deleteExpense")) + '">🗑️</button></div>';
+    }
+    rows += extras.map(function(e){
+      var c = categoryOf(e.category);
+      var title = e.note || t(c.ui);
+      var sub = e.note ? t(c.ui) : "";
+      return '<div class="exp-row extra"><span class="ico" aria-hidden="true">' + c.icon + "</span>" +
+        '<span class="meta"><span class="t">' + esc(title) + "</span>" +
+        (sub ? '<span class="s">' + esc(sub) + "</span>" : "") + "</span>" +
+        '<span class="amt">' + esc(fmtRs(e.amount)) + "</span>" +
+        '<button type="button" class="icon-btn" data-edit-extra="' + esc(e.id) + '" aria-label="' + esc(t("editExpense")) + '">✏️</button>' +
+        '<button type="button" class="icon-btn danger" data-del-extra="' + esc(e.id) + '" aria-label="' + esc(t("deleteExpense")) + '">🗑️</button></div>';
+    }).join("");
+    return '<div class="card flat exp-day"><div class="exp-day-head">' +
+      '<span class="d">📅 ' + esc(fmtDateLabel(date)) + "</span>" +
+      '<span class="amt">' + esc(t("dayTotal")) + " " + esc(fmtRs(byDay[date])) + "</span></div>" +
+      rows + "</div>";
+  }).join("");
+
+  list.querySelectorAll("[data-edit-food]").forEach(function(b){
+    b.addEventListener("click", function(){
+      $("expFoodDate").value = b.dataset.editFood;
+      loadFoodForDate();
+      $("foodFormCard").scrollIntoView({ behavior:"smooth", block:"start" });
+    });
+  });
+  list.querySelectorAll("[data-del-food]").forEach(function(b){
+    b.addEventListener("click", function(){ deleteFoodEntry(b.dataset.delFood); });
+  });
+  list.querySelectorAll("[data-edit-extra]").forEach(function(b){
+    b.addEventListener("click", function(){ editExtraEntry(b.dataset.editExtra); });
+  });
+  list.querySelectorAll("[data-del-extra]").forEach(function(b){
+    b.addEventListener("click", function(){ deleteExtraEntry(b.dataset.delExtra); });
+  });
+}
+
+/* ---- init expenses ---- */
+(function initExpenses(){
+  $("expenseMonth").value = todayStr().slice(0, 7);
+  $("expFoodDate").value = todayStr();
+  $("expExtraDate").value = todayStr();
+  renderExpenses();
+  loadExpenses();
+})();
+</script>
+<script>
+"use strict";
+/* ================= goals (10-year plan, stored on this phone only) ================= */
+var GOAL_STATUSES = [
+  { id:"not-started", ui:"statusNotStarted" },
+  { id:"in-progress", ui:"statusInProgress" },
+  { id:"done",        ui:"statusDone" }
+];
+function statusOf(id){
+  return GOAL_STATUSES.filter(function(x){ return x.id === id; })[0] || GOAL_STATUSES[0];
+}
+function clampPct(n){
+  n = Math.round(Number(n) || 0);
+  return Math.max(0, Math.min(100, n));
+}
+function goalProgress(g){
+  if(g.steps && g.steps.length){
+    var done = g.steps.filter(function(x){ return x.done; }).length;
+    return Math.round(done / g.steps.length * 100);
+  }
+  return clampPct(g.progress);
+}
+function sortedGoals(){
+  return state.goals.slice().sort(function(a, b){
+    return ((a.order || 0) - (b.order || 0)) || ((a.createdAt || 0) - (b.createdAt || 0));
+  });
+}
+function nextGoalOrder(){
+  return state.goals.reduce(function(m, g){ return Math.max(m, g.order || 0); }, 0) + 1;
+}
+function newGoalId(){
+  return "goal-" + Date.now() + "-" + Math.random().toString(36).slice(2, 8);
+}
+
+/* ---- IndexedDB: goals store ---- */
+function idbGoalsAll(){
+  return openDb().then(function(db){
+    return new Promise(function(resolve, reject){
+      var req = db.transaction("goals","readonly").objectStore("goals").getAll();
+      req.onsuccess = function(){ resolve(req.result || []); };
+      req.onerror = function(){ reject(req.error); };
+    });
+  });
+}
+function idbPutGoal(goal){
+  return openDb().then(function(db){
+    return new Promise(function(resolve, reject){
+      var tx = db.transaction("goals","readwrite");
+      tx.objectStore("goals").put(goal);
+      tx.oncomplete = function(){ resolve(); };
+      tx.onerror = function(){ reject(tx.error); };
+    });
+  });
+}
+function idbDeleteGoal(id){
+  return openDb().then(function(db){
+    return new Promise(function(resolve, reject){
+      var tx = db.transaction("goals","readwrite");
+      tx.objectStore("goals").delete(id);
+      tx.oncomplete = function(){ resolve(); };
+      tx.onerror = function(){ reject(tx.error); };
+    });
+  });
+}
+function loadGoals(){
+  return idbGoalsAll().then(function(list){
+    state.goals = list;
+    renderGoals();
+  }).catch(function(){ state.goals = []; renderGoals(); });
+}
+function upsertGoal(goal){
+  var i = state.goals.findIndex(function(g){ return g.id === goal.id; });
+  if(i >= 0) state.goals[i] = goal; else state.goals.push(goal);
+}
+
+/* ---- steps text <-> list ---- */
+function parseSteps(text){
+  return String(text || "").split("\n").map(function(line){
+    var done = false;
+    var s = line.trim();
+    var m = s.match(/^\[(x|X| )\]\s*/);
+    if(m){ done = (m[1].toLowerCase() === "x"); s = s.slice(m[0].length).trim(); }
+    s = s.replace(/^[-*•]\s*/, "").trim();
+    return s ? { text: s, done: done } : null;
+  }).filter(Boolean);
+}
+function stepsToText(steps){
+  return (steps || []).map(function(x){ return (x.done ? "[x] " : "") + x.text; }).join("\n");
+}
+
+/* ---- form ---- */
+function syncProgressInputs(fromRange){
+  var v = clampPct(fromRange ? $("goalProgress").value : $("goalProgressNum").value);
+  $("goalProgress").value = v;
+  $("goalProgressNum").value = v ? String(v) : "";
+}
+$("goalProgress").addEventListener("input", function(){ syncProgressInputs(true); });
+$("goalProgressNum").addEventListener("input", function(){ syncProgressInputs(false); });
+$("goalStatus").addEventListener("change", function(){
+  if($("goalStatus").value === "done"){ $("goalProgress").value = 100; syncProgressInputs(true); }
+  if($("goalStatus").value === "not-started"){ $("goalProgress").value = 0; syncProgressInputs(true); }
+});
+function resetGoalForm(){
+  state.editingGoalId = null;
+  $("goalTitle").value = "";
+  $("goalYear").value = "";
+  $("goalDate").value = "";
+  $("goalStatus").value = "not-started";
+  $("goalProgress").value = 0;
+  $("goalProgressNum").value = "";
+  $("goalNote").value = "";
+  $("goalSteps").value = "";
+  renderGoals();
+}
+$("cancelGoalBtn").addEventListener("click", resetGoalForm);
+$("saveGoalBtn").addEventListener("click", function(){
+  var title = $("goalTitle").value.trim();
+  if(!title){ toast(t("needGoalTitle")); $("goalTitle").focus(); return; }
+  var editing = state.editingGoalId
+    ? state.goals.filter(function(g){ return g.id === state.editingGoalId; })[0] : null;
+  var steps = parseSteps($("goalSteps").value);
+  var progress = clampPct($("goalProgressNum").value || $("goalProgress").value);
+  if(steps.length) progress = Math.round(steps.filter(function(x){ return x.done; }).length / steps.length * 100);
+  var status = $("goalStatus").value || "not-started";
+  if(progress >= 100) status = "done";
+  else if(status === "done") progress = 100;
+  else if(progress > 0 && status === "not-started") status = "in-progress";
+  var year = parseInt($("goalYear").value, 10);
+  var date = $("goalDate").value || "";
+  if(date && !year) year = Number(date.slice(0, 4));
+  var goal = {
+    id: editing ? editing.id : newGoalId(),
+    title: title,
+    year: (year >= 2020 && year <= 2100) ? year : null,
+    date: date,
+    note: $("goalNote").value.trim(),
+    status: status,
+    progress: progress,
+    steps: steps,
+    order: editing ? (editing.order || nextGoalOrder()) : nextGoalOrder(),
+    createdAt: editing ? (editing.createdAt || Date.now()) : Date.now(),
+    updatedAt: Date.now()
+  };
+  idbPutGoal(goal).then(function(){
+    upsertGoal(goal);
+    resetGoalForm();
+    toast(t("goalSaved"));
+  }).catch(function(){ toast(t("needGoalTitle")); });
+});
+function editGoal(id){
+  var g = state.goals.filter(function(x){ return x.id === id; })[0];
+  if(!g) return;
+  state.editingGoalId = id;
+  $("goalTitle").value = g.title || "";
+  $("goalYear").value = g.year ? String(g.year) : "";
+  $("goalDate").value = g.date || "";
+  renderGoals();
+  $("goalStatus").value = g.status || "not-started";
+  $("goalProgress").value = goalProgress(g);
+  syncProgressInputs(true);
+  $("goalNote").value = g.note || "";
+  $("goalSteps").value = stepsToText(g.steps);
+  $("goalFormCard").scrollIntoView({ behavior:"smooth", block:"start" });
+  $("goalTitle").focus();
+}
+function deleteGoal(id){
+  askConfirm(t("deleteGoalTitle"), t("deleteGoalBody"), t("confirmDelete"), function(){
+    idbDeleteGoal(id).then(function(){
+      state.goals = state.goals.filter(function(g){ return g.id !== id; });
+      if(state.editingGoalId === id) resetGoalForm(); else renderGoals();
+      toast(t("goalDeleted"));
+    });
+  });
+}
+function moveGoal(id, delta){
+  var list = sortedGoals();
+  var i = list.findIndex(function(g){ return g.id === id; });
+  var j = i + delta;
+  if(i < 0 || j < 0 || j >= list.length) return;
+  var tmp = list[i]; list[i] = list[j]; list[j] = tmp;
+  var chain = Promise.resolve();
+  list.forEach(function(g, idx){
+    g.order = idx + 1;
+    g.updatedAt = Date.now();
+    chain = chain.then(function(){ return idbPutGoal(g); });
+  });
+  chain.then(function(){ renderGoals(); }).catch(function(){ renderGoals(); });
+}
+function toggleStep(goalId, stepIdx, done){
+  var g = state.goals.filter(function(x){ return x.id === goalId; })[0];
+  if(!g || !g.steps || !g.steps[stepIdx]) return;
+  g.steps[stepIdx].done = done;
+  g.progress = goalProgress(g);
+  g.status = g.progress >= 100 ? "done" : (g.progress > 0 ? "in-progress" : "not-started");
+  g.updatedAt = Date.now();
+  idbPutGoal(g).then(function(){ renderGoals(); }).catch(function(){ renderGoals(); });
+}
+
+/* ---- paste import: one goal per line, optional leading year ---- */
+function parseImportLine(line){
+  var s = String(line || "").trim();
+  if(!s) return null;
+  s = s.replace(/^\[(x|X| )\]\s*/, "").replace(/^[-*•]\s*/, "").replace(/^\d+[.)]\s*/, "").trim();
+  if(!s) return null;
+  var year = null;
+  var m = s.match(/^(20\d{2})\s*[-–—:.)]\s*(.+)$/);
+  if(m){ year = Number(m[1]); s = m[2].trim(); }
+  else {
+    var m2 = s.match(/^(.+?)\s*[-–—(]\s*(20\d{2})\)?\s*$/);
+    if(m2){ s = m2[1].trim(); year = Number(m2[2]); }
+  }
+  if(!s) return null;
+  return { title: s.slice(0, 160), year: year };
+}
+$("importGoalsBtn").addEventListener("click", function(){
+  var parsed = $("goalImportText").value.split("\n").map(parseImportLine).filter(Boolean);
+  if(!parsed.length){ toast(t("needImportText")); $("goalImportText").focus(); return; }
+  var order = nextGoalOrder();
+  var chain = Promise.resolve();
+  var made = [];
+  parsed.forEach(function(item, idx){
+    var goal = {
+      id: newGoalId() + "-" + idx,
+      title: item.title, year: item.year, date: "", note: "",
+      status: "not-started", progress: 0, steps: [],
+      order: order + idx, createdAt: Date.now() + idx, updatedAt: Date.now()
+    };
+    made.push(goal);
+    chain = chain.then(function(){ return idbPutGoal(goal); });
+  });
+  chain.then(function(){
+    made.forEach(upsertGoal);
+    $("goalImportText").value = "";
+    renderGoals();
+    toast(parsed.length + " " + t("goalsImported"));
+    $("goalList").scrollIntoView({ behavior:"smooth", block:"start" });
+  }).catch(function(){ toast(t("needImportText")); });
+});
+
+/* ---- render ---- */
+function renderGoals(){
+  if(!$("goalList")) return;
+  var sel = $("goalStatus");
+  var chosen = sel.value || "not-started";
+  sel.innerHTML = GOAL_STATUSES.map(function(x){
+    return '<option value="' + x.id + '">' + esc(t(x.ui)) + "</option>";
+  }).join("");
+  sel.value = GOAL_STATUSES.some(function(x){ return x.id === chosen; }) ? chosen : "not-started";
+  $("saveGoalBtn").innerHTML = esc(t(state.editingGoalId ? "updateGoal" : "addGoal"));
+  $("cancelGoalRow").classList.toggle("hidden", !state.editingGoalId);
+  $("cancelGoalBtn").innerHTML = esc(t("cancelGoalEdit"));
+  $("importGoalsBtn").innerHTML = esc(t("importGoals"));
+
+  var list = sortedGoals();
+  var doneCount = list.filter(function(g){ return g.status === "done" || goalProgress(g) >= 100; }).length;
+  var progCount = list.filter(function(g){ return g.status === "in-progress" && goalProgress(g) < 100; }).length;
+  var overall = list.length
+    ? Math.round(list.reduce(function(sum, g){ return sum + goalProgress(g); }, 0) / list.length) : 0;
+  function stat(uiKey, value){
+    return '<div class="stat"><div class="lbl">' + bi(UI[uiKey].si, UI[uiKey].en) + '</div>' +
+      '<div class="val">' + esc(value) + "</div></div>";
+  }
+  $("goalOverallCard").innerHTML =
+    '<div class="goal-overall"><div class="lbl">' + bi(UI.goalOverall.si, UI.goalOverall.en) + "</div>" +
+    '<div class="amt">' + overall + '%</div></div>' +
+    '<div class="progress-track' + (overall >= 100 ? " done" : "") + '"><span style="width:' + overall + '%"></span></div>' +
+    '<div class="stat-grid">' +
+      stat("goalCounts", String(list.length)) +
+      stat("statusDone", String(doneCount)) +
+      stat("statusInProgress", String(progCount)) +
+      stat("statusNotStarted", String(Math.max(0, list.length - doneCount - progCount))) +
+    "</div>";
+
+  var wrap = $("goalList");
+  if(!list.length){
+    wrap.innerHTML = '<div class="card flat empty"><span class="big-ico" aria-hidden="true">🎯</span>' +
+      bi(UI.emptyGoals.si, UI.emptyGoals.en) + "</div>";
+    return;
+  }
+  wrap.innerHTML = '<div class="goal-list">' + list.map(function(g, idx){
+    var pct = goalProgress(g);
+    var status = pct >= 100 ? "done" : (g.status || "not-started");
+    var chipCls = status === "done" ? "done" : (status === "in-progress" ? "progress" : "");
+    var cardCls = status === "done" ? "is-done" : (status === "in-progress" ? "is-progress" : "");
+    var target = "";
+    if(g.date) target = t("targetBy") + ": " + fmtDateLabel(g.date);
+    else if(g.year) target = t("targetBy") + ": " + g.year;
+    var stepsHtml = "";
+    if(g.steps && g.steps.length){
+      var doneSteps = g.steps.filter(function(x){ return x.done; }).length;
+      stepsHtml = '<ul class="goal-steps">' + g.steps.map(function(step, si){
+        return '<li class="' + (step.done ? "done" : "") + '"><label>' +
+          '<input type="checkbox" aria-label="' + esc(step.text) + '" data-step-goal="' + esc(g.id) + '" data-step-idx="' + si + '"' +
+          (step.done ? " checked" : "") + ' /><span>' + esc(step.text) + "</span></label></li>";
+      }).join("") + "</ul>" +
+      '<p class="small" style="margin:8px 0 0">' + doneSteps + "/" + g.steps.length + " " + esc(t("stepsDone")) + "</p>";
+    }
+    return '<article class="goal-card ' + cardCls + '">' +
+      '<div class="goal-head"><div class="meta">' +
+        '<div class="goal-title">' + esc(g.title) + "</div>" +
+        (target ? '<div class="goal-target">📅 ' + esc(target) + "</div>" : "") +
+        '<span class="status-chip ' + chipCls + '">' + esc(t(statusOf(status).ui)) + "</span>" +
+      "</div>" +
+      (g.year ? '<div class="goal-year">' + esc(String(g.year)) + "</div>" : "") +
+      "</div>" +
+      (g.note ? '<p class="goal-note">' + esc(g.note) + "</p>" : "") +
+      '<div class="goal-progress-line"><span>' + esc(t("goalProgressLabel")) + '</span><span class="pct">' + pct + "%</span></div>" +
+      '<div class="progress-track' + (pct >= 100 ? " done" : "") + '"><span style="width:' + pct + '%"></span></div>' +
+      stepsHtml +
+      '<div class="goal-actions">' +
+        '<button type="button" class="icon-btn" data-goal-up="' + esc(g.id) + '" aria-label="' + esc(t("moveUp")) + '"' + (idx === 0 ? " disabled" : "") + '>↑</button>' +
+        '<button type="button" class="icon-btn" data-goal-down="' + esc(g.id) + '" aria-label="' + esc(t("moveDown")) + '"' + (idx === list.length - 1 ? " disabled" : "") + '>↓</button>' +
+        '<button type="button" class="btn" data-goal-edit="' + esc(g.id) + '">✏️ ' + esc(t("editGoal")) + "</button>" +
+        '<button type="button" class="btn danger" data-goal-del="' + esc(g.id) + '">🗑️ ' + esc(t("deleteGoal")) + "</button>" +
+      "</div></article>";
+  }).join("") + "</div>";
+
+  wrap.querySelectorAll("[data-step-goal]").forEach(function(box){
+    box.addEventListener("change", function(){
+      toggleStep(box.dataset.stepGoal, Number(box.dataset.stepIdx), box.checked);
+    });
+  });
+  wrap.querySelectorAll("[data-goal-edit]").forEach(function(b){
+    b.addEventListener("click", function(){ editGoal(b.dataset.goalEdit); });
+  });
+  wrap.querySelectorAll("[data-goal-del]").forEach(function(b){
+    b.addEventListener("click", function(){ deleteGoal(b.dataset.goalDel); });
+  });
+  wrap.querySelectorAll("[data-goal-up]").forEach(function(b){
+    b.addEventListener("click", function(){ moveGoal(b.dataset.goalUp, -1); });
+  });
+  wrap.querySelectorAll("[data-goal-down]").forEach(function(b){
+    b.addEventListener("click", function(){ moveGoal(b.dataset.goalDown, 1); });
+  });
+}
+
+/* ---- init goals ---- */
+(function initGoals(){
+  renderGoals();
+  loadGoals();
+})();
+
+</script>
+</body>
+</html>
